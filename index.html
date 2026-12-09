@@ -67,6 +67,7 @@ p{margin:0}
 .s-est{color:var(--est);background:var(--est-soft)}
 .s-need{color:var(--need);background:var(--need-soft)}
 .s-live{color:var(--accent);background:var(--accent-soft)}
+.s-cm{color:var(--ok);background:var(--ok-soft)}
 .live{border:1px solid var(--accent);border-radius:var(--r);padding:16px 18px;display:grid;gap:10px;background:var(--surface)}
 .live h4{font-size:var(--t-md);font-weight:600;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .live .bul{gap:5px}
@@ -320,7 +321,7 @@ footer li{break-inside:avoid}
 <body>
 <div class="wrap">
   <header class="top">
-    <div class="eyebrow" id="eyebrow">GenOS 공식 문서 v1.9.6 · GenD 공식 가이드 v1.4.4 · 확인일 2026-11-04</div>
+    <div class="eyebrow" id="eyebrow">GenOS 공식 문서 v1.9.6(최신 릴리스 v1.9.8 · 2026-12-09 형상관리 보강) · GenD 공식 가이드 v1.4.4</div>
     <h1>GenOS · GenD PM 학습 노트</h1>
     <p class="lede">고객 요구사항의 구현 가능성, 범위, 일정, 비용, 품질을 근거 있게 판단하기 위한 과정입니다. GenOS(AI 앱·에이전트 평면) 10회와 GenD(데이터 평면) 6회로 나뉩니다. 대표 페이지에서 제품을 고르세요. 회차마다 쉬운 설명, 다이어그램, 자사 플랫폼 적용, 직접 확인 과제, PM 판단, 실무 사례, 이해도 질문을 담았습니다.</p>
     <div class="top-row">
@@ -330,6 +331,7 @@ footer li{break-inside:avoid}
         <span class="item"><span class="stamp s-est">추정</span>단서로 짐작</span>
         <span class="item"><span class="stamp s-need">확인 필요</span>개발·구축팀에 물어볼 것</span>
         <span class="item"><span class="stamp s-live">실환경</span>실제 환경에서 확인 (GenOS v1.9.6만 · GenD는 문서 기준)</span>
+        <span class="item"><span class="stamp s-cm">형상관리</span>형상 관리 시스템(사내)에서 확인 (2026-12-09 기준)</span>
       </div>
       <div class="status">
         <span class="meter"><span class="bar"><i id="meter-fill"></i></span><span id="meter-text">1회차 0%</span></span>
@@ -375,7 +377,7 @@ footer li{break-inside:avoid}
             <h3>이 노트를 쓰는 법</h3>
             <div class="prose">
               <p>왼쪽 레일에서 제품을 바꾸고 회차를 고릅니다. 회차마다 ① 목표 → ② 쉬운 설명 → ③ 자사 플랫폼 적용 → ④ 직접 확인 → ⑤ PM 판단 → 실무 사례 → ⑥ 이해도 확인 → 학습 기록 → 용어 → 근거 문서 순서입니다.</p>
-              <p>모든 주장에는 근거 표시가 붙습니다. <span class="stamp s-ok">확인</span>은 자사 문서에서 확인한 것, <span class="stamp s-live">실환경</span>은 실제 GenOS 환경에서 본 것(GenD는 아직 문서 기준), <span class="stamp s-need">확인 필요</span>는 개발·구축팀에 물어볼 것입니다.</p>
+              <p>모든 주장에는 근거 표시가 붙습니다. <span class="stamp s-ok">확인</span>은 자사 문서에서 확인한 것, <span class="stamp s-live">실환경</span>은 실제 GenOS 환경에서 본 것(GenD는 아직 문서 기준), <span class="stamp s-cm">형상관리</span>는 사내 형상 관리 시스템에서 확인한 것, <span class="stamp s-need">확인 필요</span>는 개발·구축팀에 물어볼 것입니다.</p>
               <p>체크·답·메모는 자동 저장됩니다. claude.ai에서 열면 Claude 저장소에, 그 밖에서는 이 브라우저에만 저장됩니다. 채팅에서 "GenD 2회차 답 확인해줘"처럼 요청하면 저장된 답을 읽고 피드백합니다.</p>
             </div>
           </div>
@@ -484,7 +486,7 @@ footer li{break-inside:avoid}
                 <span class="vx-pages" id="vx-pages"></span>
               </div>
               <div class="vx-cols" id="vx-cols"></div>
-              <p class="small muted">릴리스 노트는 관리자 화면 <span class="mono">/update/</span>에 v1.4부터 v1.9.6까지 날짜와 함께 있습니다 <span class="stamp s-live">실환경</span>. 문서 목차보다 정확하므로 버전 판단은 릴리스 노트를 우선합니다.</p>
+              <p class="small muted">릴리스 노트는 관리자 화면 <span class="mono">/update/</span>에 v1.4부터 v1.9.6까지 날짜와 함께 있습니다 <span class="stamp s-live">실환경</span>. 2026-12-09 형상 관리 시스템 기준 최신 릴리스는 <b>v1.9.8</b>(11/26)이며, v1.9.9(12/10)·v2.0(12/29) 예정입니다 <span class="stamp s-cm">형상관리</span>. 문서 목차보다 정확하므로 버전 판단은 릴리스 노트와 형상 관리 시스템을 우선합니다.</p>
               <details>
                 <summary class="small" style="cursor:pointer">기능 문서가 처음 목차에 나온 버전</summary>
                 <ul class="milestones" id="milestones" style="margin-top:10px"></ul>
@@ -503,6 +505,7 @@ footer li{break-inside:avoid}
               <ul class="bul">
                 <li>푸터 버전 <b>v1.9.6</b>. 릴리스 노트가 관리자 화면 <span class="mono">/update/</span>에 v1.4(2025-02)부터 v1.9.6(2026-10-29)까지 날짜와 함께 있습니다. 약 2주 간격으로 버전이 나옵니다. 업그레이드가 잦다는 뜻이므로 고객 현장 버전 고정·변경 관리 합의가 필요합니다.</li>
                 <li>메뉴는 아래 지도처럼 구성됩니다. 공식 문서에 없던 메뉴: <b>스킬</b>(SKILL.md, v1.9.5), <b>젠빌더</b>(Sandbox 관리), <b>유량 제어</b>(한도 정책·한도 현황, v1.9.6), <b>인증 키</b> 통합 메뉴(전체 키·발급 정책·키 이력), 크레딧 하위의 차감 정책·비용·사용 분석·단가표, 할당량의 볼륨, 데이터 분석(데이터 소스·데이터 분석 채팅).</li>
+                <li><span class="stamp s-cm">형상관리</span> 제품 구조(2026-12-09 기준): 관리 콘솔(964개 기능) · Gen Portal(88) · Gen Builder(48) · 공통(64) · API·CLI(21). 로드맵의 큰 기능 17개를 기준으로 <b>현재 제공 / 로드맵</b>을 구분해 안내해야 하며, 젠포털·젠빌더 이관 계획도 함께 확인합니다.</li>
                 <li>이 계정에는 <b>워크스페이스·보안등급 설정·슈퍼 관리자·라이센스·환경 설정·일괄 제어·감사 로그·부하 테스트·AI 회의록</b> 메뉴가 보이지 않습니다. 문서와 릴리스 노트에는 있는 기능이므로 역할 권한 차이로 보입니다 <span class="stamp s-est">추정</span>. 로그인 직후 워크스페이스 목록 API가 호출되는 것은 확인했습니다. 메뉴가 안 보인다고 기능이 없다고 단정하면 안 되는 실제 사례입니다.</li>
                 <li>로그인 화면은 아이디·비밀번호 방식이고, 비밀번호 형식(대·소문자·숫자·특수문자, 8~20자)을 화면에서 먼저 검사합니다. 로그인 후 현재 접속 IP·최근 접속 IP·최근 로그인 일시를 보여 줍니다. SSO 선택지는 로그인 화면에 없습니다. 지원 여부는 <span class="stamp s-need">확인 필요</span>.</li>
               </ul>
@@ -630,7 +633,7 @@ footer li{break-inside:avoid}
       <div id="lesson-views"></div>
 
       <footer>
-        <p>출처: GenOS 공식 문서(확인일 2026-10-30, 기본 경로 v1.9.6)와 GenD 공식 가이드(확인일 2026-11-04, v1.4.4). 버전 비교는 문서 목차(llms.txt)의 페이지 경로를 기준으로 계산했습니다. 회차별 근거 문서는 각 회차 끝에 있고, 아래는 GenOS 1회차 근거입니다. GenD 근거는 <a href="https://gend-docs.genon.ai" target="_blank" rel="noopener">gend-docs.genon.ai</a>입니다.</p>
+        <p>출처: GenOS 공식 문서(확인일 2026-10-30, 기본 경로 v1.9.6), 형상 관리 시스템(사내, 2026-12-09 기준 최신 v1.9.8), GenD 공식 가이드(확인일 2026-11-04, v1.4.4). 버전 비교는 문서 목차(llms.txt)의 페이지 경로를 기준으로 계산했습니다. 회차별 근거 문서는 각 회차 끝에 있고, 아래는 GenOS 1회차 근거입니다. GenD 근거는 <a href="https://gend-docs.genon.ai" target="_blank" rel="noopener">gend-docs.genon.ai</a>입니다.</p>
         <ul>
           <li><a href="https://genos-docs.gitbook.io/default" target="_blank" rel="noopener">GenOS 소개</a></li>
           <li><a href="https://genos-docs.gitbook.io/default/llms.txt" target="_blank" rel="noopener">전체 목차 llms.txt</a></li>
@@ -653,7 +656,7 @@ footer li{break-inside:avoid}
 <script>
 const DATA = {"versions":[{"v":"v1.3.3","pages":22,"has":["vectordb","taskflow"]},{"v":"v1.4","pages":34,"has":["vectordb","taskflow","report"]},{"v":"v1.5","pages":42,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.1","pages":42,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.2","pages":57,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.4.0","pages":103,"has":["vectordb","auto","mcp","taskflow","report"]},{"v":"v1.6.0","pages":93,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.1","pages":93,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.1-komipo","pages":92,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.2","pages":94,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.3.0","pages":126,"has":["vectordb","auto","mcp","af3","taskflow","dataapp","report"]},{"v":"v1.6.7","pages":92,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.7.1","pages":146,"has":["vectordb","auto","mcp","multiagent","af3","taskflow","codeagent","dataapp","multitenant","report"]},{"v":"v1.7.5","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.5.1","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.6","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.8","pages":150,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.0","pages":156,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.3","pages":163,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.4","pages":161,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.5","pages":171,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.6","pages":165,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.7","pages":170,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","router","codeserving","multitenant","meeting","report"]},{"v":"v1.8.8","pages":150,"has":["vectordb","auto","drive","guardrail","mcp","a2a","multiagent","af3","credit","codeagent","dataapp","router","codeserving","multitenant","meeting","report"]},{"v":"v1.9.0","pages":155,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","security","codeagent","dataapp","router","hami","codeserving","multitenant","meeting","report"]},{"v":"v1.9.1","pages":168,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","hami","codeserving","multitenant","meeting","leadermetric","report"]},{"v":"v1.9.2","pages":171,"has":["vectordb","auto","drive","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","ha","hami","codeserving","multitenant","meeting","leadermetric","report"]},{"v":"v1.9.3","pages":181,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.4","pages":189,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.5","pages":193,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.6","pages":195,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]}],"features":[{"id":"vectordb","name":"벡터 DB 문서 적재"},{"id":"auto","name":"벡터 DB 자동 적재"},{"id":"drive","name":"AI 드라이브"},{"id":"glossary","name":"용어사전"},{"id":"guardrail","name":"가드레일"},{"id":"mcp","name":"MCP"},{"id":"a2a","name":"A2A 에이전트"},{"id":"multiagent","name":"멀티 에이전트플로우"},{"id":"af3","name":"Agentflow 3.0"},{"id":"taskflow","name":"태스크플로우"},{"id":"credit","name":"크레딧"},{"id":"workspace","name":"워크스페이스"},{"id":"security","name":"보안등급"},{"id":"approval","name":"결재"},{"id":"codeagent","name":"코딩 에이전트"},{"id":"dataapp","name":"데이터 분석 앱"},{"id":"leaderboard","name":"평가 리더보드"},{"id":"wfquality","name":"워크플로우 품질 평가"},{"id":"langfuse","name":"Langfuse 연동"},{"id":"router","name":"서비스 라우터"},{"id":"ha","name":"실행 확장(HA)"},{"id":"hami","name":"HAMi vGPU"},{"id":"codeserving","name":"코드 서빙"},{"id":"multitenant","name":"멀티터넌트 서빙(LoRA)"},{"id":"meeting","name":"AI 회의록"},{"id":"webhook","name":"이벤트 웹훅"},{"id":"leadermetric","name":"평가 지표"},{"id":"report","name":"보고서 앱"}],"lessons":[{"n":2,"title":"아키텍처와 두 흐름","judge":["화면·API·워크플로우·서빙·벡터 DB가 각각 무엇을 처리하는지 설명한다","문서 등록 흐름과 질문 응답 흐름에서 장애가 나면 어디부터 볼지 정한다","외부 시스템이 GenOS를 호출하는 경로(워크플로우 API·채팅 API·서빙 API)를 구분한다"],"docs":[{"t":"채팅 앱 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/application/dev-chat"},{"t":"워크플로우 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/workflow"},{"t":"채팅 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/chat"},{"t":"LLM 서빙 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/llm"},{"t":"서비스 라우터","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/service-router"},{"t":"서빙 로그 확인","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/api-log"},{"t":"워크플로우 전파 헤더","u":"https://genos-docs.gitbook.io/default/admin-management/settings/workflow-forward-headers"}],"cases":["특정 요청 또는 동시 요청이 늘 때 답변이 느려지는 경우 (원인 위치만 미리 보기)"],"unknown":["공식 시스템 구성도와 내부 컴포넌트 목록(벡터 DB 엔진, 서빙 엔진, 게이트웨이)","관리자 화면과 사용자 포털이 같은 서버인지, 망분리 시 배치 방식"]},{"n":3,"title":"문서 적재와 지식 관리","judge":["고객 문서 포맷에 맞는 전처리기를 고르고 그 이유를 설명한다","문서 수정·삭제·재적재가 답변에 반영되는 시점을 판단한다","자동 적재·AI 드라이브·수동 적재 중 운영 방식을 제안한다"],"docs":[{"t":"DB 문서 적재","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/vectordb"},{"t":"벡터 DB 자동 적재","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/auto_ingestion"},{"t":"AI 드라이브","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/ai-drive"},{"t":"적재 방식","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/ai-drive/ingestion-method"},{"t":"FAQ 메타데이터","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/faq-metadata"},{"t":"용어사전","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/glossary"},{"t":"Genos Doc Parser 개념 및 코드 소개","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/basic_preprocessor_for_rag/intro"},{"t":"적재용 전처리기 코드 상세 설명","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/basic_preprocessor_for_rag/intelligent_processor"},{"t":"전처리기 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/preprocessor"},{"t":"파이프라인 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/pipeline"}],"cases":["문서를 등록했는데 검색되지 않거나 답변이 틀린 경우","문서를 수정·삭제했는데 과거 내용이 계속 답변에 쓰이는 경우"],"unknown":["문서 삭제 시 벡터가 바로 지워지는지, 재적재 정책","청크 크기·겹침을 어디서 설정하는지","HWP·스캔 PDF 실제 처리 품질 검증 결과"]},{"n":4,"title":"검색과 답변 생성","judge":["검색 실패와 생성 실패를 구분해 원인을 좁힌다","메타 정보 필터·FAQ·재정렬이 품질에 주는 영향을 설명한다","출처 표시를 검수 항목으로 쓰는 방법과 한계를 안다"],"docs":[{"t":"RAG 워크플로우 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/openapi"},{"t":"Search Filter을 적용한 RAG 워크플로우 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/rag_with_search_filter"},{"t":"FAQ가 있는 RAG 구성 (v1.6.3~)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/faq-rag-v1.6.3.0"},{"t":"RAG 워크플로우 만들기 (Agentflow 3.0.0)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/agentflow3-2-rag"},{"t":"Genos VectorDB","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/deepsearfing"},{"t":"검색 시 특정 페이지만 한정하기","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/deepsearfing/search-filter"},{"t":"Genos Merge Retriever","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-merge-retriever"},{"t":"Genos Unified RAG Chain","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-unified-rag-chain"},{"t":"MNC Verified RAG Chain Single Turn","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-verified-rag-chain-single-turn"},{"t":"메타 정보 활용 에이전트플로우 만들기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/meta-info-workflow"},{"t":"Agentic RAG","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/agentic_rag"},{"t":"프롬프트 엔지니어링","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/prompt"},{"t":"리랭킹 모델 학습","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/trainer/reranking"}],"cases":["문서를 등록했는데 답변이 틀린 경우"],"unknown":["키워드+벡터 하이브리드 검색을 기본 노드가 지원하는지","재정렬(리랭킹)이 기본 적용인지 선택인지"]},{"n":5,"title":"모델과 에이전트","judge":["자체 서빙과 외부 API 중 고객 조건에 맞는 쪽을 근거와 함께 고른다","모델 교체 시 필요한 검증 범위를 정한다","에이전트가 외부 시스템을 호출할 때 실패·중복 실행 대응을 요구사항으로 적는다"],"docs":[{"t":"모델 관리","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/model"},{"t":"모델 서빙","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/model-serving"},{"t":"외부 API 추가","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/external-api"},{"t":"LLM 모델 서빙 시 권장 옵션","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-info"},{"t":"MCP 도구 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-tool"},{"t":"MCP 서버 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-server"},{"t":"MCP 도구 카탈로그","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-tool-catalog"},{"t":"MCP 도구로 노출 설정하기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-expose-workflow"},{"t":"A2A 에이전트","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/a2a"},{"t":"에이전트 게이트웨이","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/a2a/gateway"},{"t":"멀티 에이전트플로우 만들기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/create_multi_agentflow"},{"t":"리서치 에이전트","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/research-agent"},{"t":"코딩 에이전트 사용","u":"https://genos-docs.gitbook.io/default/getting-started/application-use/code-agent-use"}],"cases":["에이전트가 외부 시스템을 호출하다 실패하거나 중복 실행하는 경우"],"unknown":["도구 호출 재시도·멱등성 처리 방식","사람 승인 단계(Human-in-the-loop) 지원 여부"]},{"n":6,"title":"권한과 보안","judge":["고객 조직·문서 분류 체계를 관리 그룹·역할·보안등급·워크스페이스에 매핑한다","권한 노출을 검수할 시나리오를 만든다","데이터가 플랫폼 밖으로 나가는 지점을 설명한다"],"docs":[{"t":"사용자 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/user"},{"t":"관리 그룹 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/group"},{"t":"정책 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/policy"},{"t":"역할 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/role"},{"t":"워크스페이스 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/workspace"},{"t":"슈퍼 관리자 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/super-admin"},{"t":"보안등급 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/security-level"},{"t":"결재","u":"https://genos-docs.gitbook.io/default/admin-management/settings/approval"},{"t":"가드레일 필터 만들기/적용하기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/guardrail/guardrail_guide"},{"t":"탐지 로그","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/guardrail/detect-log"},{"t":"인증 키 없이 호출","u":"https://genos-docs.gitbook.io/default/admin-management/settings/anonymous-call"}],"cases":["사용자마다 볼 수 있는 문서가 다르거나 권한 없는 정보가 노출되는 경우"],"unknown":["SSO·LDAP 등 외부 인증 연동","감사로그 범위와 보관 기간","개인정보 마스킹 기능","외부 API 사용 시 전송 데이터 범위"]},{"n":7,"title":"구축과 연동","judge":["고객 요청을 설정·추가 개발·외부 연동으로 분류한다","개발망→운영망 이관 절차가 일정에 주는 영향을 설명한다","폐쇄망 구축에서 미리 확보할 것(패키지·이미지·모델 파일)을 나열한다"],"docs":[{"t":"코드 스페이스","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_space"},{"t":"코드 서빙","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_serving"},{"t":"코드 서빙 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_serving/promotion_code_serving"},{"t":"GenOS 라이브러리","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/import-genos"},{"t":"워크플로우 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/promotion"},{"t":"이벤트 웹훅","u":"https://genos-docs.gitbook.io/default/admin-management/settings/event-webhook"},{"t":"환경 설정","u":"https://genos-docs.gitbook.io/default/admin-management/settings/genos-config"},{"t":"도커 이미지 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/docker"},{"t":"PypI 패키지 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/pypi"},{"t":"파이썬 코드 기반 FastAPI 앱과 GenOS 채팅 연동하기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/mocking-flowise"}],"cases":["고객의 기능 요청이 설정 변경인지 추가 개발인지 불분명한 경우"],"unknown":["설치 가이드·최소/권장 H/W·OS·Kubernetes 요구사항","폐쇄망 설치·업그레이드 절차","표준 구축 WBS와 투입 인력"]},{"n":8,"title":"성능·용량·비용","judge":["\"동시 사용자 100명\" 요구를 측정 가능한 조건으로 바꾼다","GPU·외부 API·크레딧 중 비용을 좌우하는 요소를 설명한다","부하시험 계획에 들어갈 항목을 정한다"],"docs":[{"t":"모델 서빙 스케일 아웃","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-scaleout"},{"t":"모델 서빙 실행 확장(HA)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/model-serving-ha"},{"t":"LLM 모델 서빙 시 권장 옵션","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-info"},{"t":"서빙 리비전 월 예산","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/revision-budget"},{"t":"멀티터넌트 서빙","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/multitenancy"},{"t":"GPU 할당량","u":"https://genos-docs.gitbook.io/default/admin-management/settings/quota-gpu"},{"t":"HAMi vGPU 모드","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/hami-vgpu"},{"t":"인스턴스 타입 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/instance"},{"t":"크레딧 설명 및 정책","u":"https://genos-docs.gitbook.io/default/credit/manual"},{"t":"차감 크레딧 및 토큰 요금 설정","u":"https://genos-docs.gitbook.io/default/credit/manual/pricing"},{"t":"주요 사용 시나리오","u":"https://genos-docs.gitbook.io/default/credit/manual/usage-scenarios"},{"t":"GPU","u":"https://genos-docs.gitbook.io/default/dashboard/overview/gpu"}],"cases":["특정 요청 또는 동시 요청이 늘 때 답변이 느려지는 경우"],"unknown":["표준 부하시험 결과와 시험 조건","GPU 1장당 동시 처리량 기준","라이선스 단가·과금 체계"]},{"n":9,"title":"품질과 운영","judge":["\"정확도 95%\" 같은 요구를 평가 데이터·지표·판정 기준으로 구체화한다","운영 중 품질 저하를 어디서 발견하는지 설명한다","변경(모델·문서·워크플로우) 후 재검증 기준을 정한다"],"docs":[{"t":"평가 리더보드","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/leaderboard"},{"t":"평가 지표","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/metric"},{"t":"워크플로우 품질 평가","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow-quality"},{"t":"데이터셋","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset"},{"t":"데이터셋 자동 생성","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset/auto-generation"},{"t":"데이터셋 근거 재검증","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset/revalidation"},{"t":"LLM 모델 평가 하기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/trainer/llm-eval"},{"t":"시스템","u":"https://genos-docs.gitbook.io/default/dashboard/overview/system"},{"t":"서비스","u":"https://genos-docs.gitbook.io/default/dashboard/overview/service"},{"t":"Langfuse 연동","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/langfuse"},{"t":"피드백 사유 수집","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/application/dev-chat/feedback-collection"}],"cases":["\"정확도 95%\" 요구를 바로 수락하지 않고 측정 정의부터 합의하는 경우"],"unknown":["백업·복구 절차와 RPO/RTO","장애 대응 체계와 로그 보관 위치","릴리스 노트와 버전 지원 정책"]},{"n":10,"title":"프로젝트 적용","judge":["고객 요구사항을 기능 대응표로 정리한다","PoC 범위·성공 기준·일정을 제안한다","검수 기준과 운영 인수인계 항목을 정한다"],"docs":[{"t":"GenOS 소개","u":"https://genos-docs.gitbook.io/default/readme"},{"t":"주요 사용 시나리오","u":"https://genos-docs.gitbook.io/default/credit/manual/usage-scenarios"},{"t":"워크플로우 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/promotion"}],"cases":["여섯 가지 실무 사례 종합 점검"],"unknown":["표준 PoC 템플릿과 기간","역할·책임(R&R) 기준"]}]};
 const BASE = "https://genos-docs.gitbook.io/default/";
-const STAMP = {ok:'<span class="stamp s-ok">확인</span>', gen:'<span class="stamp s-gen">원리</span>', est:'<span class="stamp s-est">추정</span>', need:'<span class="stamp s-need">확인 필요</span>', live:'<span class="stamp s-live">실환경</span>'};
+const STAMP = {ok:'<span class="stamp s-ok">확인</span>', gen:'<span class="stamp s-gen">원리</span>', est:'<span class="stamp s-est">추정</span>', need:'<span class="stamp s-need">확인 필요</span>', live:'<span class="stamp s-live">실환경</span>', cm:'<span class="stamp s-cm">형상관리</span>'};
 const GBASE = "https://gend-docs.genon.ai/";
 const link = (t, p) => `<a href="${p.startsWith("gend:") ? GBASE + p.slice(5) : /^https?:/.test(p) ? p : BASE + p}" target="_blank" rel="noopener">${t}</a>`;
 
@@ -1373,7 +1376,7 @@ const L2 = {
   live: [
     `관리자 화면 로그인은 <code>POST /api/admin/auth/login</code>이고 관리자 API는 <code>/api/admin/…</code> 아래에 있습니다. 채팅 API(<code>/api/genportal</code>)·게이트웨이 API(<code>/api/gateway</code>)와 경로가 다릅니다.`,
     `대시보드 › 시스템 탭: 클러스터 리소스 · 서버 정보 · <b>파드 정보</b> · GPU 메모리 정보 · 네트워크 I/O 정보 · 클러스터 이벤트 정보. 파드 정보 탭이 있으므로 컨테이너 오케스트레이션 위에서 동작한다는 추정이 거의 확인됩니다.`,
-    `릴리스 노트: v1.9.4에 채팅 스트리밍 버퍼를 Redis 스트림으로, 채팅 첨부 이미지 저장소를 MinIO로 옮겼다고 적혀 있습니다. 서비스 라우터는 v1.9.4부터 Triton gRPC도 지원합니다.`,
+    `릴리스 노트: v1.9.4에 채팅 스트리밍 버퍼를 Redis 스트림으로, 채팅 첨부 이미지 저장소를 MinIO로 옮겼습니다(v1.9.9에서 SeaweedFS로 전환 예정, 2026-12-09 기준 {cm}). 서비스 라우터는 v1.9.4부터 Triton gRPC도 지원합니다. 권한 판정은 v1.9.7~v1.9.8에서 OpenFGA로 전환됐습니다 {cm}.`,
     `서비스 라우터 목록 컬럼: ID · 이름 · 엔드포인트 · 유형(예: 서빙 - LLM) · 제작자 · 관리 그룹 · 등록일시. 모델 서빙 상세 탭: 기본 정보 · 리비전 목록 · 컨테이너 상태 · 플러그인, 배포 이력에 요청 수·입력 토큰 수·출력 토큰 수가 남습니다.`,
     `공식 구성도와 노드 구성은 여전히 {need}.`,
   ],
@@ -1406,7 +1409,7 @@ const L2 = {
         `워크플로우 엔진: Flowise(2.2.3, 3.0.0). 워크플로우 리비전은 도커 이미지·인스턴스 타입·복제본·최대 큐 크기·최대 동시 실행 수로 실행 환경을 정합니다. {ok} [[RAG 워크플로우 만들기 (Agentflow 3.0.0)|basic-tutorials/guides/workflow/agentflow3-2-rag]]`,
         `모델 서빙 엔진: LLM·임베딩·리랭킹·VLM은 vLLM 기반, 그 밖에 Triton. 서빙 유형은 7가지입니다. {ok} [[모델 서빙 실행 확장(HA)|basic-tutorials/guides/llm/model-serving-ha]]`,
         `실행 단위: 문서에 파드, configmap, 롤아웃(재시작) 같은 표현이 나옵니다. 컨테이너 오케스트레이션(쿠버네티스 계열) 위에서 동작하는 것으로 보입니다. {est} [[워크플로우 전파 헤더|admin-management/settings/workflow-forward-headers]]`,
-        `저장소와 보조 서비스: NFS(자동 적재 경로), 내부 Gitea(코드 서빙 저장소), MariaDB(장기 메모리 정본), Redis·RabbitMQ(크레딧 과금 오류 설명), Temporal(적재 파이프라인 모니터링), 프로메테우스(HA 지표), Langfuse(실행 기록). {ok}`,
+        `저장소와 보조 서비스: NFS(자동 적재 경로), 파일 저장소(MinIO → v1.9.9 SeaweedFS 전환 예정 {cm}), 내부 Gitea(코드 서빙 저장소), MariaDB(장기 메모리 정본), Redis·RabbitMQ 4.x(메시지 큐·크레딧 과금), OpenFGA(권한 판정, v1.9.7~v1.9.8 전환 {cm}), Temporal(적재 파이프라인 모니터링), 프로메테우스(HA 지표), Langfuse(실행 기록). {ok}`,
         `노드 수, 망 구성, 구성요소별 버전과 이중화 방식 {need}`
       ] },
     { h: `계층별로 먼저 볼 화면`,
@@ -1473,7 +1476,7 @@ const L2 = {
     `서빙 API: /api/gateway/rep/serving/{id}/v1/chat/completions, OpenAI 호환.`,
     `서비스 라우터: 여러 리비전을 고정 엔드포인트 뒤에 묶음. 유형별 경로, 가중치·카나리·Shadow, 서킷 브레이커, 규칙 기반 라우팅.`,
     `인증 키 없이 호출: 리소스 단위 옵션, 기본 미사용, 결재 필요, 켜면 호출자 통제·사용량 집계 불가.`,
-    `문서에 나오는 구성요소: Weaviate(벡터 DB 노드), Flowise, vLLM·Triton, 파드·configmap(컨테이너 기반으로 추정), NFS, Gitea, MariaDB, Redis·RabbitMQ, Temporal, 프로메테우스, Langfuse. 공식 구성도는 공개 문서에 없음.`,
+    `문서에 나오는 구성요소: Weaviate(벡터 DB 노드), Flowise, vLLM·Triton, 파드·configmap(컨테이너 기반으로 추정), NFS, MinIO(v1.9.9 SeaweedFS 전환 예정), Gitea, MariaDB, Redis·RabbitMQ 4.x, OpenFGA(v1.9.7~v1.9.8 전환), Temporal, 프로메테우스, Langfuse. 공식 구성도는 공개 문서에 없음.`,
     `이용 로그: 모델 서빙·코드 서빙·워크플로우·MCP 서버·서비스 라우터 상세에 있음. 기본 검색 항목 요청 ID·POD ID·IP·세션 ID, JSON 키 사용자 지정 검색.`,
     `워크플로우 리비전 설정: 도커 이미지, 인스턴스 타입, 복제본, GPU 할당량, 최대 큐 크기, 최대 동시 실행 수, 환경 변수.`
   ],
@@ -1483,7 +1486,12 @@ const L2 = {
     [`SSE 스트리밍`, `답을 한 번에 주지 않고 글자가 생기는 대로 흘려보내는 방식`, `채팅 API /chat, 워크플로우 API stream 옵션`, `포털 화면이 스트리밍을 처리할 수 있는지`],
     [`이용 로그`, `누가 언제 무엇을 호출했는지 남긴 기록`, `서빙·워크플로우·MCP 서버·라우터 상세 탭`, `보관 기간과 반출 방법`],
     [`파드`, `컨테이너가 실제로 실행되는 단위`, `HA·롤아웃·이용 로그(POD ID)에 등장`, `장애 시 재시작 영향`],
-    [`OpenAI 호환 API`, `널리 쓰이는 호출 형식을 그대로 따름`, `서빙 API와 외부 API 추가의 기본 포맷`, `기존 개발 도구를 그대로 쓸 수 있는지`]
+    [`OpenAI 호환 API`, `널리 쓰이는 호출 형식을 그대로 따름`, `서빙 API와 외부 API 추가의 기본 포맷`, `기존 개발 도구를 그대로 쓸 수 있는지`],
+    [`APIM`, `API Management. API 호출 한도·인증·차단 등을 통합 관리하는 계층`, `유량 제어·비상 차단·호출 한도 통합 관리`, `외부 연동·과부하 통제 요구 시 적용 범위 확인`],
+    [`OpenFGA`, `세밀한 관계 기반 접근 제어(ReBAC)를 판정하는 오픈소스 권한 엔진`, `v1.9.7~v1.9.8에서 권한 판정 체계로 전환`, `복잡한 조직·리소스 권한 요구 및 업그레이드 영향 확인`],
+    [`SeaweedFS`, `대용량 파일·오브젝트를 분산 저장하는 오픈소스 파일 저장소`, `v1.9.9에서 기존 MinIO를 대체해 전환 예정`, `업그레이드 시 데이터 이전·중단 시간·롤백 절차 확인`],
+    [`일괄 제어`, `여러 서비스·리소스를 한 번에 시작·중지·상태 제어하는 운영 기능`, `관리 콘솔 운영 기능(MCP 서버·모델 서빙까지 확대 추세)`, `점검·장애 복구 시 일괄 재기동 범위 확인`],
+    [`PD 분리`, `Prefill(프롬프트 입력 처리)과 Decode(토큰 생성) 단계를 별도 노드로 분리해 서빙하는 기법`, `v1.9.6 릴리스 노트에 PD(prefill·decode) 분리 서빙으로 반영`, `대규모 동시 요청·긴 컨텍스트 환경의 GPU 구성 검토`]
   ]
 };
 
@@ -1496,6 +1504,7 @@ const L3 = {
     `전처리기 목록 컬럼: 제목 · 확장자 · 타입(전처리기 패키지) · 연결 상태(온라인/오프라인) · 배포 상태. 고객·과제별 맞춤 전처리기가 여러 개 등록돼 있고, 확장자에 <b>hwp, hwpx</b>를 포함한 것도 있습니다. HWP는 맞춤 전처리기로 처리한 사례가 있다는 뜻이며, 표준 경로와 품질은 여전히 {need}.`,
     `릴리스 노트 v1.9.6: '재적재 시 이전 적재 청크가 누적되는 현상 수정', 'API 업로드 시 보안 등급 미지정이면 0등급(공개)으로 저장되도록 수정', '적재가 1시간을 넘기면 사용자 취소로 중단되는 현상 수정', 전처리기 기본 코드 2.2.5 반영. 이전 버전 고객은 이 세 가지가 실무 사례의 원인 후보에 들어갑니다.`,
     `릴리스 노트 v1.9.5: AI 드라이브 파이프라인 전처리기, 인증 키로 벡터 DB·AI 드라이브 외부 호출, 외부 호출 로그 탭. v1.9.4: FAQ 등록 시 Weaviate 메타데이터 동시 등록.`,
+    `실제 요구사항 회신 사례: "문서 단위 이력은 있지만 청크 단위 수정 이력은 없음. 대안은 원본 수정 후 덮어쓰기(재적재)"처럼, 기본 기능 한계와 운영 대안을 함께 안내하는 판정이 중요합니다. {cm}`,
   ],
   goals: [
     `고객 문서 포맷에 맞는 전처리기를 고르고 그 이유를 설명한다.`,
@@ -1745,6 +1754,7 @@ const L5 = {
     `도구 › <b>스킬</b> 메뉴(SKILL.md 패키지 등록·스크립트 실행, v1.9.5)가 있습니다. 공식 문서 목차에는 아직 없습니다.`,
     `릴리스 노트 v1.9.6: 서빙 엔진에 SGLang·커스텀 엔진 추가, PD(prefill·decode) 분리 서빙, 멀티노드 서빙, 노드 배치·GPU 카드 지정. v1.9.4: MCP 신규 사양(2026-07-28 스펙) 지원.`,
     `도구 호출 재시도·멱등 처리 주체와 사람 승인 단계는 화면만으로는 알 수 없습니다. {need}`,
+    `로드맵·고도화 방향(2026-12-09 기준): 유량 제어·APIM(비상 차단에서 호출 한도 통합 관리로 확대), 일괄 제어 확대(MCP 서버·모델 서빙까지), AI 드라이브 에이전트 연동. {cm}`,
   ],
   goals: [
     `자체 서빙과 외부 API 중 고객 조건에 맞는 쪽을 근거와 함께 고른다.`,
@@ -1857,6 +1867,7 @@ const L6 = {
     `운영 › 인증 키 › 전체 키 컬럼: 상태 · 키 유형 · 호출 범위 · 허용 IP 대역 · 만료 일자 · 분당 요청 한도(RPM) · 소유자 · 담당자 · 요청 수 · 마지막 사용. 필터에 만료 예정·장기 미사용·삭제된 계정이 있어 키 위생 점검을 화면에서 할 수 있습니다.`,
     `IAM › 역할 목록 예: '공용 리소스 읽기 (전체 사용자 기본)', '커스텀 대시보드 RW'처럼 리소스 단위 역할로 운영하고 있습니다. 결재 목록은 리소스 · 결재 대상 · 결재 유형 · 신청자 · 결재자 · 결재 상태 구조입니다.`,
     `로그인은 아이디·비밀번호이며 접속 IP와 최근 로그인 일시를 표시합니다. SSO·LDAP는 화면에 없으므로 {need}.`,
+    `권한 판정은 v1.9.7~v1.9.8에서 <b>OpenFGA</b>로 전환됐습니다. 또한 v1.9.9의 "AI 드라이브 API를 채팅 사용자 권한으로 호출"(검토 단계, 2026-12-09 기준)은 기존 확인 질문("API 호출 시 누구 기준으로 보안등급이 적용되나")과 직접 연결됩니다. {cm}`,
   ],
   goals: [
     `고객 조직과 문서 분류 체계를 관리 그룹·역할·보안등급·워크스페이스에 매핑한다.`,
@@ -1985,6 +1996,7 @@ const L7 = {
     `전처리기 목록에 고객·과제별 맞춤 전처리기가 다수 등록돼 있습니다. '추가 개발'로 분류한 전처리기 맞춤이 실제로 흔한 작업이라는 뜻입니다.`,
     `릴리스 노트 v1.9.6: 코드 서빙 리비전에 NFS 루트 마운트 옵션, 모델 서빙·Triton 리비전에 고정 마운트·포트·런타임 한도 설정. v1.9.4: 젠빌더(GitHub 복수 계정 연동, 배포 게이트) 통합.`,
     `관리자 전용 › 리소스에 도커 이미지·PyPI·NPM·JAR·인스턴스 타입 메뉴가 그대로 있습니다. 설치 사양·폐쇄망 반입 절차는 화면에 없으므로 {need}.`,
+    `실제 요구사항의 개발 주체 분포(2026-12-09 기준): <b>기존 기능 활용 40.6% · 사이트 FDE 30.4% · 제품 개발 7.2%</b>. 업그레이드·이관 검토 시 릴리스의 "기존 시스템 영향" 블록을 반드시 먼저 확인합니다. {cm}`,
   ],
   goals: [
     `고객 요청을 기본 제공·설정·추가 개발·외부 연동·확인 필요로 분류한다.`,
@@ -2116,6 +2128,7 @@ const L8 = {
     `운영 › 유량 제어 › 한도 정책(v1.9.6): 대상(전체·관리그룹·사용자·인증 키) · 적용 방식(구성원 각자) · 지표(예: 동시 진행 대화 수) · 값 · 모드(기록/집행). 동시 요청 한도를 플랫폼에서 걸 수 있습니다.`,
     `운영 › 크레딧: 크레딧 현황 · 차감 정책 · 비용·사용 분석 · 단가표. 서빙 배포 이력에 요청 수와 입출력 토큰 수가 남아 비용 추정 근거가 됩니다.`,
     `라이선스 과금 단위는 여전히 {need}.`,
+    `<b>답변이 느린 경우 진단 추가</b>: v1.9.7부터 제공하는 <b>트레이스별 구간 소요시간 보기</b>를 진단 순서에 포함해 어느 구간(검색·전처리·추론 등)에서 지연이 발생하는지 먼저 분리합니다. {cm}`,
   ],
   goals: [
     `"동시 사용자 100명" 같은 요구를 측정 가능한 조건으로 바꾼다.`,
@@ -2244,6 +2257,7 @@ const L9 = {
     `평가 메뉴: 리더보드(LLM·워크플로우), 평가지표(LLM·워크플로우·Langfuse). 릴리스 노트 v1.9.4: 워크플로우 품질 평가(골든 데이터셋, 배포 연동 자동 평가, 임계 판정, 품질저하 알림), 채팅 앱 회귀 실행기. v1.9.6: 데이터셋 근거 재검증, 조항 단위 청킹과 골든셋 자동 생성.`,
     `워크플로우 이용 로그에서 실패 건만 골라 볼 수 있고, 서비스별 호출 건수에 인증 키 직접 호출이 구분됩니다(v1.9.6).`,
     `버전이 약 2주마다 나옵니다. 백업·복구·업그레이드 절차는 릴리스 노트에 없으므로 {need}. 운영 계약에 업그레이드 주기와 회귀 테스트 책임을 넣어야 합니다.`,
+    `평가 고도화(오프라인 평가, A/B 테스트, 채팅 이력 데이터셋)가 진행 중이며, 무중단 배포는 "구조 개선" 과제로 2027 상반기 로드맵 반영을 검토 중입니다(2026-12-09 기준). {cm}`,
   ],
   goals: [
     `"정확도 95%" 같은 요구를 평가 데이터·지표·판정 기준으로 구체화한다.`,
@@ -2369,6 +2383,7 @@ const L10 = {
   live: [
     `기능 대응표 갱신: 감사 로그 → 기본 제공(권한·활성화 확인), 부하 성능 → 부하 테스트 도구로 측정(수치는 합의), 동시 요청 통제 → 유량 제어 설정, PII 마스킹 → 기본 제공(v1.9.1). SSO·설치 사양·백업은 여전히 확인 필요.`,
     `릴리스 노트가 관리자 화면에 있으므로 '고객 현장 버전에 이 기능이 있나'는 해당 버전의 릴리스 노트로 먼저 확인할 수 있습니다.`,
+    `실제 요구사항 처리 절차: <b>요구사항 등록 → 회신 → 양측 확인 → 이력 관리</b>. 기능 대응표는 형상 관리 추적표 열(연결 기능 ID, 기능 보유, 개발 주체, 적용 버전, 양측 확인, 근거 기능 번호)에 맞춰 작성합니다. {cm}`,
   ],
   goals: [
     `고객 요구사항을 기능 대응표로 정리한다.`,
@@ -2511,7 +2526,11 @@ const L10 = {
     [`PoC`, `본 사업 전에 핵심 불확실성을 작게 시험하는 단계`, `확인 필요 항목을 시험`, `성공 기준 합의`],
     [`WBS`, `해야 할 일을 단계와 작업으로 쪼갠 표`, `적재·권한·연동·평가·이관 단계`, `공수는 근거로 채움`],
     [`R&amp;R`, `역할과 책임 나누기`, `PM·구축팀·인프라·고객 현업·보안·IT`, `고객 제공물 책임 명시`],
-    [`인수인계`, `운영자에게 넘기는 문서와 절차`, `권한 매핑, 적재 절차, 품질 평가, 장애 확인 순서`, `운영 담당자 확정`]
+    [`인수인계`, `운영자에게 넘기는 문서와 절차`, `권한 매핑, 적재 절차, 품질 평가, 장애 확인 순서`, `운영 담당자 확정`],
+    [`형상 관리`, `제품 기능·버전·고객별 요구사항과 반영 이력을 체계적으로 추적·관리하는 체계`, `사내 형상 관리 시스템(버전별 기능, 고객 설치 현황, 요구사항 추적)`, `제안·구축 시 기준 버전과 반영 여부 확인`],
+    [`기능 번호`, `제품 기능을 고유하게 식별하는 코드(예: SL-01-01)`, `형상 관리 추적표·기능 대응표의 근거 키`, `요구사항 매핑 시 기능 번호로 근거 명시`],
+    [`사이트 FDE`, `고객 현장에 투입되어 맞춤 설정·연동·개발을 수행하는 전담 엔지니어`, `요구사항 개발 주체 분류 중 하나(기존 기능 활용 / 사이트 FDE / 제품 개발)`, `표준 제품 반영 대상인지 현장 전용인지 구분`],
+    [`협의 건·회신·확인`, `요구사항을 등록하고 제품/개발팀이 회신한 뒤 양측이 합의를 확정하는 절차`, `형상 관리 요구사항 처리 상태 흐름`, `합의 완료(양측 확인) 전에는 범위 확정 불가`]
   ]
 };
 
@@ -3417,7 +3436,7 @@ try { const t = localStorage.getItem("genos-study-track"); if(TRACKS[t]) activeT
 function fmt(s){
   return String(s == null ? "" : s)
     .replace(/&(?![a-zA-Z]+;|#\d+;)/g, "&amp;")
-    .replace(/\{(ok|gen|est|need|live)\}/g, (_, k) => STAMP[k])
+    .replace(/\{(ok|gen|est|need|live|cm)\}/g, (_, k) => STAMP[k])
     .replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (_, t, p) => link(t, p));
 }
 const bul = arr => `<ul class="bul">${arr.map(x => `<li>${fmt(x)}</li>`).join("")}</ul>`;

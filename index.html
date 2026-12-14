@@ -251,6 +251,10 @@ figcaption{font-size:var(--t-sm);color:var(--muted);max-width:72ch;line-height:1
 .ablock{display:grid;gap:10px;min-width:0}
 .ablock + .ablock{padding-top:10px}
 .ablock h4{font-size:var(--t-md);font-weight:600}
+.deep > summary{cursor:pointer;width:fit-content;font-size:var(--t-sm);font-weight:600;color:var(--accent);padding:4px 0}
+.deep > summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.deep-body{display:grid;gap:22px;margin-top:14px;padding-left:16px;border-left:2px solid var(--line);min-width:0}
+@media (max-width:600px){.deep-body{padding-left:10px}}
 .qs{display:grid;gap:14px}
 .case{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;display:grid;gap:12px;min-width:0}
 .case h4{font-family:var(--f-display);font-weight:500;font-size:var(--t-lg)}
@@ -654,7 +658,7 @@ footer li{break-inside:avoid}
 </div>
 
 <script>
-const DATA = {"versions":[{"v":"v1.3.3","pages":22,"has":["vectordb","taskflow"]},{"v":"v1.4","pages":34,"has":["vectordb","taskflow","report"]},{"v":"v1.5","pages":42,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.1","pages":42,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.2","pages":57,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.4.0","pages":103,"has":["vectordb","auto","mcp","taskflow","report"]},{"v":"v1.6.0","pages":93,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.1","pages":93,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.1-komipo","pages":92,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.2","pages":94,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.3.0","pages":126,"has":["vectordb","auto","mcp","af3","taskflow","dataapp","report"]},{"v":"v1.6.7","pages":92,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.7.1","pages":146,"has":["vectordb","auto","mcp","multiagent","af3","taskflow","codeagent","dataapp","multitenant","report"]},{"v":"v1.7.5","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.5.1","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.6","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.8","pages":150,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.0","pages":156,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.3","pages":163,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.4","pages":161,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.5","pages":171,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.6","pages":165,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.7","pages":170,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","router","codeserving","multitenant","meeting","report"]},{"v":"v1.8.8","pages":150,"has":["vectordb","auto","drive","guardrail","mcp","a2a","multiagent","af3","credit","codeagent","dataapp","router","codeserving","multitenant","meeting","report"]},{"v":"v1.9.0","pages":155,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","security","codeagent","dataapp","router","hami","codeserving","multitenant","meeting","report"]},{"v":"v1.9.1","pages":168,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","hami","codeserving","multitenant","meeting","leadermetric","report"]},{"v":"v1.9.2","pages":171,"has":["vectordb","auto","drive","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","ha","hami","codeserving","multitenant","meeting","leadermetric","report"]},{"v":"v1.9.3","pages":181,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.4","pages":189,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.5","pages":193,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.6","pages":195,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.7","pages":null,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report","openfga","appserving","tracedur","emergency"]},{"v":"v1.9.8","pages":null,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report","openfga","appserving","tracedur","emergency","apim","evalplus","roletarget"]}],"features":[{"id":"vectordb","name":"벡터 DB 문서 적재"},{"id":"auto","name":"벡터 DB 자동 적재"},{"id":"drive","name":"AI 드라이브"},{"id":"glossary","name":"용어사전"},{"id":"guardrail","name":"가드레일"},{"id":"mcp","name":"MCP"},{"id":"a2a","name":"A2A 에이전트"},{"id":"multiagent","name":"멀티 에이전트플로우"},{"id":"af3","name":"Agentflow 3.0"},{"id":"taskflow","name":"태스크플로우"},{"id":"credit","name":"크레딧"},{"id":"workspace","name":"워크스페이스"},{"id":"security","name":"보안등급"},{"id":"approval","name":"결재"},{"id":"codeagent","name":"코딩 에이전트"},{"id":"dataapp","name":"데이터 분석 앱"},{"id":"leaderboard","name":"평가 리더보드"},{"id":"wfquality","name":"워크플로우 품질 평가"},{"id":"langfuse","name":"Langfuse 연동"},{"id":"router","name":"서비스 라우터"},{"id":"ha","name":"실행 확장(HA)"},{"id":"hami","name":"HAMi vGPU"},{"id":"codeserving","name":"코드 서빙"},{"id":"multitenant","name":"멀티터넌트 서빙(LoRA)"},{"id":"meeting","name":"AI 회의록"},{"id":"webhook","name":"이벤트 웹훅"},{"id":"leadermetric","name":"평가 지표"},{"id":"report","name":"보고서 앱"},{"id":"openfga","name":"OpenFGA 권한 판정"},{"id":"appserving","name":"앱 서빙(젠빌더 폐쇄망 배포)"},{"id":"tracedur","name":"트레이스 구간 소요시간"},{"id":"emergency","name":"유량 제어 비상 차단"},{"id":"apim","name":"APIM 통합 한도 관리"},{"id":"evalplus","name":"평가 고도화(다건 A/B·정성)"},{"id":"roletarget","name":"역할 대상 지정"}],"lessons":[{"n":2,"title":"아키텍처와 두 흐름","judge":["화면·API·워크플로우·서빙·벡터 DB가 각각 무엇을 처리하는지 설명한다","문서 등록 흐름과 질문 응답 흐름에서 장애가 나면 어디부터 볼지 정한다","외부 시스템이 GenOS를 호출하는 경로(워크플로우 API·채팅 API·서빙 API)를 구분한다"],"docs":[{"t":"채팅 앱 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/application/dev-chat"},{"t":"워크플로우 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/workflow"},{"t":"채팅 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/chat"},{"t":"LLM 서빙 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/llm"},{"t":"서비스 라우터","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/service-router"},{"t":"서빙 로그 확인","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/api-log"},{"t":"워크플로우 전파 헤더","u":"https://genos-docs.gitbook.io/default/admin-management/settings/workflow-forward-headers"}],"cases":["특정 요청 또는 동시 요청이 늘 때 답변이 느려지는 경우 (원인 위치만 미리 보기)"],"unknown":["공식 시스템 구성도와 내부 컴포넌트 목록(벡터 DB 엔진, 서빙 엔진, 게이트웨이)","관리자 화면과 사용자 포털이 같은 서버인지, 망분리 시 배치 방식"]},{"n":3,"title":"문서 적재와 지식 관리","judge":["고객 문서 포맷에 맞는 전처리기를 고르고 그 이유를 설명한다","문서 수정·삭제·재적재가 답변에 반영되는 시점을 판단한다","자동 적재·AI 드라이브·수동 적재 중 운영 방식을 제안한다"],"docs":[{"t":"DB 문서 적재","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/vectordb"},{"t":"벡터 DB 자동 적재","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/auto_ingestion"},{"t":"AI 드라이브","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/ai-drive"},{"t":"적재 방식","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/ai-drive/ingestion-method"},{"t":"FAQ 메타데이터","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/faq-metadata"},{"t":"용어사전","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/glossary"},{"t":"Genos Doc Parser 개념 및 코드 소개","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/basic_preprocessor_for_rag/intro"},{"t":"적재용 전처리기 코드 상세 설명","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/basic_preprocessor_for_rag/intelligent_processor"},{"t":"전처리기 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/preprocessor"},{"t":"파이프라인 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/pipeline"}],"cases":["문서를 등록했는데 검색되지 않거나 답변이 틀린 경우","문서를 수정·삭제했는데 과거 내용이 계속 답변에 쓰이는 경우"],"unknown":["문서 삭제 시 벡터가 바로 지워지는지, 재적재 정책","청크 크기·겹침을 어디서 설정하는지","HWP·스캔 PDF 실제 처리 품질 검증 결과"]},{"n":4,"title":"검색과 답변 생성","judge":["검색 실패와 생성 실패를 구분해 원인을 좁힌다","메타 정보 필터·FAQ·재정렬이 품질에 주는 영향을 설명한다","출처 표시를 검수 항목으로 쓰는 방법과 한계를 안다"],"docs":[{"t":"RAG 워크플로우 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/openapi"},{"t":"Search Filter을 적용한 RAG 워크플로우 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/rag_with_search_filter"},{"t":"FAQ가 있는 RAG 구성 (v1.6.3~)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/faq-rag-v1.6.3.0"},{"t":"RAG 워크플로우 만들기 (Agentflow 3.0.0)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/agentflow3-2-rag"},{"t":"Genos VectorDB","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/deepsearfing"},{"t":"검색 시 특정 페이지만 한정하기","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/deepsearfing/search-filter"},{"t":"Genos Merge Retriever","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-merge-retriever"},{"t":"Genos Unified RAG Chain","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-unified-rag-chain"},{"t":"MNC Verified RAG Chain Single Turn","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-verified-rag-chain-single-turn"},{"t":"메타 정보 활용 에이전트플로우 만들기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/meta-info-workflow"},{"t":"Agentic RAG","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/agentic_rag"},{"t":"프롬프트 엔지니어링","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/prompt"},{"t":"리랭킹 모델 학습","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/trainer/reranking"}],"cases":["문서를 등록했는데 답변이 틀린 경우"],"unknown":["키워드+벡터 하이브리드 검색을 기본 노드가 지원하는지","재정렬(리랭킹)이 기본 적용인지 선택인지"]},{"n":5,"title":"모델과 에이전트","judge":["자체 서빙과 외부 API 중 고객 조건에 맞는 쪽을 근거와 함께 고른다","모델 교체 시 필요한 검증 범위를 정한다","에이전트가 외부 시스템을 호출할 때 실패·중복 실행 대응을 요구사항으로 적는다"],"docs":[{"t":"모델 관리","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/model"},{"t":"모델 서빙","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/model-serving"},{"t":"외부 API 추가","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/external-api"},{"t":"LLM 모델 서빙 시 권장 옵션","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-info"},{"t":"MCP 도구 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-tool"},{"t":"MCP 서버 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-server"},{"t":"MCP 도구 카탈로그","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-tool-catalog"},{"t":"MCP 도구로 노출 설정하기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-expose-workflow"},{"t":"A2A 에이전트","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/a2a"},{"t":"에이전트 게이트웨이","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/a2a/gateway"},{"t":"멀티 에이전트플로우 만들기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/create_multi_agentflow"},{"t":"리서치 에이전트","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/research-agent"},{"t":"코딩 에이전트 사용","u":"https://genos-docs.gitbook.io/default/getting-started/application-use/code-agent-use"}],"cases":["에이전트가 외부 시스템을 호출하다 실패하거나 중복 실행하는 경우"],"unknown":["도구 호출 재시도·멱등성 처리 방식","사람 승인 단계(Human-in-the-loop) 지원 여부"]},{"n":6,"title":"권한과 보안","judge":["고객 조직·문서 분류 체계를 관리 그룹·역할·보안등급·워크스페이스에 매핑한다","권한 노출을 검수할 시나리오를 만든다","데이터가 플랫폼 밖으로 나가는 지점을 설명한다"],"docs":[{"t":"사용자 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/user"},{"t":"관리 그룹 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/group"},{"t":"정책 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/policy"},{"t":"역할 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/role"},{"t":"워크스페이스 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/workspace"},{"t":"슈퍼 관리자 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/super-admin"},{"t":"보안등급 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/security-level"},{"t":"결재","u":"https://genos-docs.gitbook.io/default/admin-management/settings/approval"},{"t":"가드레일 필터 만들기/적용하기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/guardrail/guardrail_guide"},{"t":"탐지 로그","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/guardrail/detect-log"},{"t":"인증 키 없이 호출","u":"https://genos-docs.gitbook.io/default/admin-management/settings/anonymous-call"}],"cases":["사용자마다 볼 수 있는 문서가 다르거나 권한 없는 정보가 노출되는 경우"],"unknown":["SSO·LDAP 등 외부 인증 연동","감사로그 범위와 보관 기간","개인정보 마스킹 기능","외부 API 사용 시 전송 데이터 범위"]},{"n":7,"title":"구축과 연동","judge":["고객 요청을 설정·추가 개발·외부 연동으로 분류한다","개발망→운영망 이관 절차가 일정에 주는 영향을 설명한다","폐쇄망 구축에서 미리 확보할 것(패키지·이미지·모델 파일)을 나열한다"],"docs":[{"t":"코드 스페이스","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_space"},{"t":"코드 서빙","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_serving"},{"t":"코드 서빙 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_serving/promotion_code_serving"},{"t":"GenOS 라이브러리","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/import-genos"},{"t":"워크플로우 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/promotion"},{"t":"이벤트 웹훅","u":"https://genos-docs.gitbook.io/default/admin-management/settings/event-webhook"},{"t":"환경 설정","u":"https://genos-docs.gitbook.io/default/admin-management/settings/genos-config"},{"t":"도커 이미지 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/docker"},{"t":"PypI 패키지 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/pypi"},{"t":"파이썬 코드 기반 FastAPI 앱과 GenOS 채팅 연동하기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/mocking-flowise"}],"cases":["고객의 기능 요청이 설정 변경인지 추가 개발인지 불분명한 경우"],"unknown":["설치 가이드·최소/권장 H/W·OS·Kubernetes 요구사항","폐쇄망 설치·업그레이드 절차","표준 구축 WBS와 투입 인력"]},{"n":8,"title":"성능·용량·비용","judge":["\"동시 사용자 100명\" 요구를 측정 가능한 조건으로 바꾼다","GPU·외부 API·크레딧 중 비용을 좌우하는 요소를 설명한다","부하시험 계획에 들어갈 항목을 정한다"],"docs":[{"t":"모델 서빙 스케일 아웃","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-scaleout"},{"t":"모델 서빙 실행 확장(HA)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/model-serving-ha"},{"t":"LLM 모델 서빙 시 권장 옵션","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-info"},{"t":"서빙 리비전 월 예산","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/revision-budget"},{"t":"멀티터넌트 서빙","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/multitenancy"},{"t":"GPU 할당량","u":"https://genos-docs.gitbook.io/default/admin-management/settings/quota-gpu"},{"t":"HAMi vGPU 모드","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/hami-vgpu"},{"t":"인스턴스 타입 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/instance"},{"t":"크레딧 설명 및 정책","u":"https://genos-docs.gitbook.io/default/credit/manual"},{"t":"차감 크레딧 및 토큰 요금 설정","u":"https://genos-docs.gitbook.io/default/credit/manual/pricing"},{"t":"주요 사용 시나리오","u":"https://genos-docs.gitbook.io/default/credit/manual/usage-scenarios"},{"t":"GPU","u":"https://genos-docs.gitbook.io/default/dashboard/overview/gpu"}],"cases":["특정 요청 또는 동시 요청이 늘 때 답변이 느려지는 경우"],"unknown":["표준 부하시험 결과와 시험 조건","GPU 1장당 동시 처리량 기준","라이선스 단가·과금 체계"]},{"n":9,"title":"품질과 운영","judge":["\"정확도 95%\" 같은 요구를 평가 데이터·지표·판정 기준으로 구체화한다","운영 중 품질 저하를 어디서 발견하는지 설명한다","변경(모델·문서·워크플로우) 후 재검증 기준을 정한다"],"docs":[{"t":"평가 리더보드","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/leaderboard"},{"t":"평가 지표","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/metric"},{"t":"워크플로우 품질 평가","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow-quality"},{"t":"데이터셋","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset"},{"t":"데이터셋 자동 생성","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset/auto-generation"},{"t":"데이터셋 근거 재검증","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset/revalidation"},{"t":"LLM 모델 평가 하기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/trainer/llm-eval"},{"t":"시스템","u":"https://genos-docs.gitbook.io/default/dashboard/overview/system"},{"t":"서비스","u":"https://genos-docs.gitbook.io/default/dashboard/overview/service"},{"t":"Langfuse 연동","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/langfuse"},{"t":"피드백 사유 수집","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/application/dev-chat/feedback-collection"}],"cases":["\"정확도 95%\" 요구를 바로 수락하지 않고 측정 정의부터 합의하는 경우"],"unknown":["백업·복구 절차와 RPO/RTO","장애 대응 체계와 로그 보관 위치","릴리스 노트와 버전 지원 정책"]},{"n":10,"title":"프로젝트 적용","judge":["고객 요구사항을 기능 대응표로 정리한다","PoC 범위·성공 기준·일정을 제안한다","검수 기준과 운영 인수인계 항목을 정한다"],"docs":[{"t":"GenOS 소개","u":"https://genos-docs.gitbook.io/default/readme"},{"t":"주요 사용 시나리오","u":"https://genos-docs.gitbook.io/default/credit/manual/usage-scenarios"},{"t":"워크플로우 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/promotion"}],"cases":["여섯 가지 실무 사례 종합 점검"],"unknown":["표준 PoC 템플릿과 기간","역할·책임(R&R) 기준"]}]};
+const DATA = {"versions":[{"v":"v1.3.3","pages":22,"has":["vectordb","taskflow"]},{"v":"v1.4","pages":34,"has":["vectordb","taskflow","report"]},{"v":"v1.5","pages":42,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.1","pages":42,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.2","pages":57,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.5.4.0","pages":103,"has":["vectordb","auto","mcp","taskflow","report"]},{"v":"v1.6.0","pages":93,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.1","pages":93,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.1-komipo","pages":92,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.2","pages":94,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.6.3.0","pages":126,"has":["vectordb","auto","mcp","af3","taskflow","dataapp","report"]},{"v":"v1.6.7","pages":92,"has":["vectordb","auto","taskflow","report"]},{"v":"v1.7.1","pages":146,"has":["vectordb","auto","mcp","multiagent","af3","taskflow","codeagent","dataapp","multitenant","report"]},{"v":"v1.7.5","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.5.1","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.6","pages":154,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.7.8","pages":150,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.0","pages":156,"has":["vectordb","auto","guardrail","mcp","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.3","pages":163,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.4","pages":161,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.5","pages":171,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.6","pages":165,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","codeagent","dataapp","codeserving","multitenant","report"]},{"v":"v1.8.7","pages":170,"has":["vectordb","auto","guardrail","mcp","a2a","multiagent","af3","taskflow","credit","codeagent","dataapp","router","codeserving","multitenant","meeting","report"]},{"v":"v1.8.8","pages":150,"has":["vectordb","auto","drive","guardrail","mcp","a2a","multiagent","af3","credit","codeagent","dataapp","router","codeserving","multitenant","meeting","report"]},{"v":"v1.9.0","pages":155,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","security","codeagent","dataapp","router","hami","codeserving","multitenant","meeting","report"]},{"v":"v1.9.1","pages":168,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","hami","codeserving","multitenant","meeting","leadermetric","report"]},{"v":"v1.9.2","pages":171,"has":["vectordb","auto","drive","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","ha","hami","codeserving","multitenant","meeting","leadermetric","report"]},{"v":"v1.9.3","pages":181,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.4","pages":189,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.5","pages":193,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.6","pages":195,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report"]},{"v":"v1.9.7","pages":null,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report","openfga","appserving","tracedur","emergency"]},{"v":"v1.9.8","pages":null,"has":["vectordb","auto","drive","glossary","guardrail","mcp","a2a","multiagent","af3","credit","workspace","security","approval","codeagent","dataapp","leaderboard","wfquality","langfuse","router","ha","hami","codeserving","multitenant","meeting","webhook","leadermetric","report","openfga","appserving","tracedur","emergency","apim","evalplus","roletarget"]}],"features":[{"id":"vectordb","name":"벡터 DB 문서 적재"},{"id":"auto","name":"벡터 DB 자동 적재"},{"id":"drive","name":"AI 드라이브"},{"id":"glossary","name":"용어사전"},{"id":"guardrail","name":"가드레일"},{"id":"mcp","name":"MCP"},{"id":"a2a","name":"A2A 에이전트"},{"id":"multiagent","name":"멀티 에이전트플로우"},{"id":"af3","name":"Agentflow 3.0"},{"id":"taskflow","name":"태스크플로우"},{"id":"credit","name":"크레딧"},{"id":"workspace","name":"워크스페이스"},{"id":"security","name":"보안등급"},{"id":"approval","name":"결재"},{"id":"codeagent","name":"코딩 에이전트"},{"id":"dataapp","name":"데이터 분석 앱"},{"id":"leaderboard","name":"평가 리더보드"},{"id":"wfquality","name":"워크플로우 품질 평가"},{"id":"langfuse","name":"Langfuse 연동"},{"id":"router","name":"서비스 라우터"},{"id":"ha","name":"실행 확장(HA)"},{"id":"hami","name":"HAMi vGPU"},{"id":"codeserving","name":"코드 서빙"},{"id":"multitenant","name":"멀티터넌트 서빙(LoRA)"},{"id":"meeting","name":"AI 회의록"},{"id":"webhook","name":"이벤트 웹훅"},{"id":"leadermetric","name":"평가 지표"},{"id":"report","name":"보고서 앱"},{"id":"openfga","name":"OpenFGA 권한 판정"},{"id":"appserving","name":"앱 서빙(젠빌더 폐쇄망 배포)"},{"id":"tracedur","name":"트레이스 구간 소요시간"},{"id":"emergency","name":"유량 제어 비상 차단"},{"id":"apim","name":"APIM 통합 한도 관리"},{"id":"evalplus","name":"평가 고도화(다건 A/B·정성)"},{"id":"roletarget","name":"역할 대상 지정"}],"lessons":[{"n":2,"title":"아키텍처와 두 흐름","judge":["화면·API·워크플로우·서빙·벡터 DB가 각각 무엇을 처리하는지 설명한다","문서 등록 흐름과 질문 응답 흐름에서 장애가 나면 어디부터 볼지 정한다","외부 시스템이 GenOS를 호출하는 경로(워크플로우 API·채팅 API·서빙 API)를 구분한다"],"docs":[{"t":"채팅 앱 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/application/dev-chat"},{"t":"워크플로우 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/workflow"},{"t":"채팅 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/chat"},{"t":"LLM 서빙 API 사용","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/api/llm"},{"t":"서비스 라우터","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/service-router"},{"t":"서빙 로그 확인","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/api-log"},{"t":"워크플로우 전파 헤더","u":"https://genos-docs.gitbook.io/default/admin-management/settings/workflow-forward-headers"}],"cases":["특정 요청 또는 동시 요청이 늘 때 답변이 느려지는 경우 (원인 위치만 미리 보기)"],"unknown":["공식 시스템 구성도와 내부 컴포넌트 목록(벡터 DB 엔진, 서빙 엔진, 게이트웨이)","관리자 화면과 사용자 포털이 같은 서버인지, 망분리 시 배치 방식"]},{"n":3,"title":"문서 적재와 지식 관리","judge":["고객 문서 포맷에 맞는 전처리기를 고르고 그 이유를 설명한다","문서 수정·삭제·재적재가 답변에 반영되는 시점을 판단한다","자동 적재·AI 드라이브·수동 적재 중 운영 방식을 제안한다"],"docs":[{"t":"DB 문서 적재","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/vectordb"},{"t":"벡터 DB 자동 적재","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/auto_ingestion"},{"t":"AI 드라이브","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/ai-drive"},{"t":"적재 방식","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/ai-drive/ingestion-method"},{"t":"FAQ 메타데이터","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/faq-metadata"},{"t":"용어사전","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/glossary"},{"t":"Genos Doc Parser 개념 및 코드 소개","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/basic_preprocessor_for_rag/intro"},{"t":"적재용 전처리기 코드 상세 설명","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/basic_preprocessor_for_rag/intelligent_processor"},{"t":"전처리기 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/preprocessor"},{"t":"파이프라인 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/pipeline"}],"cases":["문서를 등록했는데 검색되지 않거나 답변이 틀린 경우","문서를 수정·삭제했는데 과거 내용이 계속 답변에 쓰이는 경우"],"unknown":["문서 삭제 시 벡터가 바로 지워지는지, 재적재 정책","청크 크기·겹침을 어디서 설정하는지","HWP·스캔 PDF 실제 처리 품질 검증 결과"]},{"n":4,"title":"검색과 답변 생성","judge":["검색 실패와 생성 실패를 구분해 원인을 좁힌다","메타 정보 필터·FAQ·재정렬이 품질에 주는 영향을 설명한다","출처 표시를 검수 항목으로 쓰는 방법과 한계를 안다"],"docs":[{"t":"RAG 워크플로우 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/openapi"},{"t":"Search Filter을 적용한 RAG 워크플로우 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/rag_with_search_filter"},{"t":"FAQ가 있는 RAG 구성 (v1.6.3~)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/faq-rag-v1.6.3.0"},{"t":"RAG 워크플로우 만들기 (Agentflow 3.0.0)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/agentflow3-2-rag"},{"t":"Genos VectorDB","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/deepsearfing"},{"t":"검색 시 특정 페이지만 한정하기","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/deepsearfing/search-filter"},{"t":"Genos Merge Retriever","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-merge-retriever"},{"t":"Genos Unified RAG Chain","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-unified-rag-chain"},{"t":"MNC Verified RAG Chain Single Turn","u":"https://genos-docs.gitbook.io/default/flowise-nodes/components/mnc-verified-rag-chain-single-turn"},{"t":"메타 정보 활용 에이전트플로우 만들기 (2026-12-14 현재 주소 없음)","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/meta-info-workflow"},{"t":"Agentic RAG","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/agentic_rag"},{"t":"프롬프트 엔지니어링","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/prompt"},{"t":"리랭킹 모델 학습","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/trainer/reranking"}],"cases":["문서를 등록했는데 답변이 틀린 경우"],"unknown":["키워드+벡터 하이브리드 검색을 기본 노드가 지원하는지","재정렬(리랭킹)이 기본 적용인지 선택인지"]},{"n":5,"title":"모델과 에이전트","judge":["자체 서빙과 외부 API 중 고객 조건에 맞는 쪽을 근거와 함께 고른다","모델 교체 시 필요한 검증 범위를 정한다","에이전트가 외부 시스템을 호출할 때 실패·중복 실행 대응을 요구사항으로 적는다"],"docs":[{"t":"모델 관리","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/model"},{"t":"모델 서빙","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/model-serving"},{"t":"외부 API 추가","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/external-api"},{"t":"LLM 모델 서빙 시 권장 옵션","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-info"},{"t":"MCP 도구 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-tool"},{"t":"MCP 서버 만들기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-server"},{"t":"MCP 도구 카탈로그","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-tool-catalog"},{"t":"MCP 도구로 노출 설정하기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/mcp/mcp-expose-workflow"},{"t":"A2A 에이전트","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/a2a"},{"t":"에이전트 게이트웨이","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/a2a/gateway"},{"t":"멀티 에이전트플로우 만들기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/create_multi_agentflow"},{"t":"리서치 에이전트","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/research-agent"},{"t":"코딩 에이전트 사용","u":"https://genos-docs.gitbook.io/default/getting-started/application-use/code-agent-use"}],"cases":["에이전트가 외부 시스템을 호출하다 실패하거나 중복 실행하는 경우"],"unknown":["도구 호출 재시도·멱등성 처리 방식","사람 승인 단계(Human-in-the-loop) 지원 여부"]},{"n":6,"title":"권한과 보안","judge":["고객 조직·문서 분류 체계를 관리 그룹·역할·보안등급·워크스페이스에 매핑한다","권한 노출을 검수할 시나리오를 만든다","데이터가 플랫폼 밖으로 나가는 지점을 설명한다"],"docs":[{"t":"사용자 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/user"},{"t":"관리 그룹 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/group"},{"t":"정책 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/policy"},{"t":"역할 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/role"},{"t":"워크스페이스 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/workspace"},{"t":"슈퍼 관리자 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/super-admin"},{"t":"보안등급 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/iam/security-level"},{"t":"결재","u":"https://genos-docs.gitbook.io/default/admin-management/settings/approval"},{"t":"가드레일 필터 만들기/적용하기","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/guardrail/guardrail_guide"},{"t":"탐지 로그","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/guardrail/detect-log"},{"t":"인증 키 없이 호출","u":"https://genos-docs.gitbook.io/default/admin-management/settings/anonymous-call"}],"cases":["사용자마다 볼 수 있는 문서가 다르거나 권한 없는 정보가 노출되는 경우"],"unknown":["SSO·LDAP 등 외부 인증 연동","감사로그 범위와 보관 기간","개인정보 마스킹 기능","외부 API 사용 시 전송 데이터 범위"]},{"n":7,"title":"구축과 연동","judge":["고객 요청을 설정·추가 개발·외부 연동으로 분류한다","개발망→운영망 이관 절차가 일정에 주는 영향을 설명한다","폐쇄망 구축에서 미리 확보할 것(패키지·이미지·모델 파일)을 나열한다"],"docs":[{"t":"코드 스페이스","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_space"},{"t":"코드 서빙","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_serving"},{"t":"코드 서빙 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/code_serving/promotion_code_serving"},{"t":"GenOS 라이브러리","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/development/import-genos"},{"t":"워크플로우 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/promotion"},{"t":"이벤트 웹훅","u":"https://genos-docs.gitbook.io/default/admin-management/settings/event-webhook"},{"t":"환경 설정","u":"https://genos-docs.gitbook.io/default/admin-management/settings/genos-config"},{"t":"도커 이미지 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/docker"},{"t":"PypI 패키지 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/pypi"},{"t":"파이썬 코드 기반 FastAPI 앱과 GenOS 채팅 연동하기 (2026-12-14 현재 주소 없음)","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/workflow/mocking-flowise"}],"cases":["고객의 기능 요청이 설정 변경인지 추가 개발인지 불분명한 경우"],"unknown":["설치 가이드·최소/권장 H/W·OS·Kubernetes 요구사항","폐쇄망 설치·업그레이드 절차","표준 구축 WBS와 투입 인력"]},{"n":8,"title":"성능·용량·비용","judge":["\"동시 사용자 100명\" 요구를 측정 가능한 조건으로 바꾼다","GPU·외부 API·크레딧 중 비용을 좌우하는 요소를 설명한다","부하시험 계획에 들어갈 항목을 정한다"],"docs":[{"t":"모델 서빙 스케일 아웃","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-scaleout"},{"t":"모델 서빙 실행 확장(HA)","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/model-serving-ha"},{"t":"LLM 모델 서빙 시 권장 옵션","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/serving-info"},{"t":"서빙 리비전 월 예산","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/llm/revision-budget"},{"t":"멀티터넌트 서빙","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/serving/multitenancy"},{"t":"GPU 할당량","u":"https://genos-docs.gitbook.io/default/admin-management/settings/quota-gpu"},{"t":"HAMi vGPU 모드","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/hami-vgpu"},{"t":"인스턴스 타입 관리","u":"https://genos-docs.gitbook.io/default/admin-management/settings/resource/instance"},{"t":"크레딧 설명 및 정책","u":"https://genos-docs.gitbook.io/default/credit/manual"},{"t":"차감 크레딧 및 토큰 요금 설정","u":"https://genos-docs.gitbook.io/default/credit/manual/pricing"},{"t":"주요 사용 시나리오","u":"https://genos-docs.gitbook.io/default/credit/manual/usage-scenarios"},{"t":"GPU","u":"https://genos-docs.gitbook.io/default/dashboard/overview/gpu"}],"cases":["특정 요청 또는 동시 요청이 늘 때 답변이 느려지는 경우"],"unknown":["표준 부하시험 결과와 시험 조건","GPU 1장당 동시 처리량 기준","라이선스 단가·과금 체계"]},{"n":9,"title":"품질과 운영","judge":["\"정확도 95%\" 같은 요구를 평가 데이터·지표·판정 기준으로 구체화한다","운영 중 품질 저하를 어디서 발견하는지 설명한다","변경(모델·문서·워크플로우) 후 재검증 기준을 정한다"],"docs":[{"t":"평가 리더보드","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/leaderboard"},{"t":"평가 지표","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/metric"},{"t":"워크플로우 품질 평가","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow-quality"},{"t":"데이터셋","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset"},{"t":"데이터셋 자동 생성","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset/auto-generation"},{"t":"데이터셋 근거 재검증","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/data/dataset/revalidation"},{"t":"LLM 모델 평가 하기","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/trainer/llm-eval"},{"t":"시스템","u":"https://genos-docs.gitbook.io/default/dashboard/overview/system"},{"t":"서비스","u":"https://genos-docs.gitbook.io/default/dashboard/overview/service"},{"t":"Langfuse 연동","u":"https://genos-docs.gitbook.io/default/advanced-tutorials/guides/langfuse"},{"t":"피드백 사유 수집","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/application/dev-chat/feedback-collection"}],"cases":["\"정확도 95%\" 요구를 바로 수락하지 않고 측정 정의부터 합의하는 경우"],"unknown":["백업·복구 절차와 RPO/RTO","장애 대응 체계와 로그 보관 위치","릴리스 노트와 버전 지원 정책"]},{"n":10,"title":"프로젝트 적용","judge":["고객 요구사항을 기능 대응표로 정리한다","PoC 범위·성공 기준·일정을 제안한다","검수 기준과 운영 인수인계 항목을 정한다"],"docs":[{"t":"GenOS 소개","u":"https://genos-docs.gitbook.io/default/readme"},{"t":"주요 사용 시나리오","u":"https://genos-docs.gitbook.io/default/credit/manual/usage-scenarios"},{"t":"워크플로우 이관","u":"https://genos-docs.gitbook.io/default/basic-tutorials/guides/workflow/promotion"}],"cases":["여섯 가지 실무 사례 종합 점검"],"unknown":["표준 PoC 템플릿과 기간","역할·책임(R&R) 기준"]}]};
 const BASE = "https://genos-docs.gitbook.io/default/";
 const STAMP = {ok:'<span class="stamp s-ok">확인</span>', gen:'<span class="stamp s-gen">원리</span>', est:'<span class="stamp s-est">추정</span>', need:'<span class="stamp s-need">확인 필요</span>', live:'<span class="stamp s-live">실환경</span>', cm:'<span class="stamp s-cm">형상관리</span>'};
 const GBASE = "https://gend-docs.genon.ai/";
@@ -1087,7 +1091,7 @@ const FIGS = {};
 
   /* 8회차 a: 큐 신호 */
   def("l8a", 880, 230, "LLM 계열 서빙에서 자동 확장의 큐 신호가 0으로 남는 이유와 Triton과의 차이",
-    "게이트웨이가 한 리비전에 보내는 동시 요청(기본 10)보다 vLLM 엔진이 한 번에 묶는 수가 훨씬 커서 대기열이 생기지 않습니다. 그래서 자동 확장을 큐 신호에 맡겨도 LLM 계열은 늘지 않습니다.",
+    "게이트웨이가 한 리비전에 보내는 동시 요청(기본 10)보다 vLLM 엔진이 한 번에 묶는 수가 훨씬 커서 대기열이 생기지 않습니다. 그래서 자동 확장을 큐 신호에 맡겨도 LLM 계열은 늘지 않습니다. 그림의 기본 10은 v1.9.6 문서 기준이고, v1.9.8 문서는 기본 200으로 적지만 큐가 잘 쌓이지 않는다는 설명은 같습니다.",
     note(30, 30, "LLM 계열 (vLLM 기반)") +
     box(30, 50, 100, 50, ["요청 다수"]) +
     arrow("l8a", "130,75 170,75") +
@@ -1401,13 +1405,14 @@ const L2 = {
           [`서비스 라우터 {ok}`, `라우터 엔드포인트 + 유형별 경로(<code>/v1/chat/completions</code>, <code>/v1/embeddings</code>, <code>/v1/rerank</code>, <code>/run/v2</code>)`, `라우터 인증 키(허용 IP·만료일·호출 한도)`, `뒤에 묶인 리비전 중 하나의 응답. 호출하는 쪽은 리비전 교체를 모름`]
         ] },
       items: [
-        `<b>인증 키 없이 호출</b>은 모델 서빙·코드 서빙·워크플로우·MCP 서버·서비스 라우터마다 켤 수 있는 옵션입니다. 기본은 미사용이고 결재가 필요하며, 켜면 호출자를 특정할 수 없어 호출자 기준 통제와 사용량 집계가 적용되지 않습니다. {ok} [[인증 키 없이 호출|admin-management/settings/anonymous-call]]`
+        `<b>인증 키 없이 호출</b>은 모델 서빙·코드 서빙·워크플로우·MCP 서버·서비스 라우터마다 켤 수 있는 옵션입니다. 기본은 미사용이고 결재가 필요하며, 켜면 호출자를 특정할 수 없어 호출자 기준 통제와 사용량 집계가 적용되지 않습니다. {ok} [[인증 키 없이 호출|admin-management/settings/anonymous-call]]`,
+        `채팅 API의 경로와 스트리밍 방식은 문서 판에 따라 다르게 기록돼 있습니다. 아래 기술 심화의 표를 함께 보세요. {need}`
       ] },
     { h: `문서에 등장하는 내부 구성요소`,
       intro: `공식 구성도는 공개 문서에 없습니다. 아래는 여러 문서에 흩어져 나오는 이름을 모은 것입니다. 이름은 문서에서 확인했지만, 이들이 어떻게 배치되는지는 확인이 필요합니다.`,
       items: [
         `벡터 DB: Genos VectorDB 노드가 "위비에이트(Weaviate) 기반"이라고 적혀 있습니다. {ok} [[Genos VectorDB|flowise-nodes/components/deepsearfing]]`,
-        `워크플로우 엔진: Flowise(2.2.3, 3.0.0). 워크플로우 리비전은 도커 이미지·인스턴스 타입·복제본·최대 큐 크기·최대 동시 실행 수로 실행 환경을 정합니다. {ok} [[RAG 워크플로우 만들기 (Agentflow 3.0.0)|basic-tutorials/guides/workflow/agentflow3-2-rag]]`,
+        `워크플로우 엔진: Flowise(2.2.3, 3.0.0. v1.9.8 문서의 튜토리얼 제목에는 3.1.3이 나옵니다). 워크플로우 리비전은 도커 이미지·인스턴스 타입·복제본·최대 큐 크기·최대 동시 실행 수로 실행 환경을 정합니다. {ok} [[RAG 워크플로우 만들기 (Agentflow 3.0.0)|basic-tutorials/guides/workflow/agentflow3-2-rag]]`,
         `모델 서빙 엔진: LLM·임베딩·리랭킹·VLM은 vLLM 기반, 그 밖에 Triton. 서빙 유형은 7가지입니다. {ok} [[모델 서빙 실행 확장(HA)|basic-tutorials/guides/llm/model-serving-ha]]`,
         `실행 단위: 문서에 파드, configmap, 롤아웃(재시작) 같은 표현이 나옵니다. 컨테이너 오케스트레이션(쿠버네티스 계열) 위에서 동작하는 것으로 보입니다. {est} [[워크플로우 전파 헤더|admin-management/settings/workflow-forward-headers]]`,
         `저장소와 보조 서비스: NFS(자동 적재 경로), 파일 저장소(MinIO → v2.0 SeaweedFS 전환 예정 {cm}), 내부 Gitea(코드 서빙 저장소), MariaDB(장기 메모리 정본), Redis·RabbitMQ 4.4(메시지 큐·크레딧 과금), OpenFGA(권한 판정, v1.9.7~v1.9.8 전환 {cm}), Temporal(적재 파이프라인 모니터링), 프로메테우스(HA 지표), Langfuse(실행 기록). {ok}`,
@@ -1492,7 +1497,9 @@ const L2 = {
     [`OpenFGA`, `세밀한 관계 기반 접근 제어(ReBAC)를 판정하는 오픈소스 권한 엔진`, `v1.9.7~v1.9.8에서 권한 판정 체계로 전환`, `복잡한 조직·리소스 권한 요구 및 업그레이드 영향 확인`],
     [`SeaweedFS`, `대용량 파일·오브젝트를 분산 저장하는 오픈소스 파일 저장소`, `v2.0에서 기존 MinIO를 대체해 전환 예정(2026-12-07 형상관리 데이터 기준·시스템 화면 11/25 기준과 일부 차이)`, `업그레이드 시 데이터 이전·중단 시간·롤백 절차 확인`],
     [`일괄 제어`, `여러 서비스·리소스를 한 번에 시작·중지·상태 제어하는 운영 기능`, `관리 콘솔 운영 기능(v1.9.7 전용 Flowise → v1.9.9 MCP·전처리기·코드스페이스, 모델 서빙은 이후 버전 · 2026-12-07 형상관리 데이터 기준)`, `점검·장애 복구 시 일괄 재기동 범위 확인`],
-    [`PD 분리`, `Prefill(프롬프트 입력 처리)과 Decode(토큰 생성) 단계를 별도 노드로 분리해 서빙하는 기법`, `v1.9.6 릴리스 노트에 PD(prefill·decode) 분리 서빙으로 반영`, `대규모 동시 요청·긴 컨텍스트 환경의 GPU 구성 검토`]
+    [`PD 분리`, `Prefill(프롬프트 입력 처리)과 Decode(토큰 생성) 단계를 별도 노드로 분리해 서빙하는 기법`, `v1.9.6 릴리스 노트에 PD(prefill·decode) 분리 서빙으로 반영`, `대규모 동시 요청·긴 컨텍스트 환경의 GPU 구성 검토`],
+    [`추적 ID(trace id)`, `요청 한 건에 붙이는 고유 번호`, `x-genos-trace-id 헤더. 이용 로그와 피드백을 묶음`, `고객 시스템이 보내고 자기 로그에도 남기는지`],
+    [`socket.io`, `서버와 브라우저가 연결을 유지하며 주고받는 방식의 하나`, `채팅 API 문서 보관본(2026-10-23)의 토큰 스트리밍 방식`, `현장 버전의 스트리밍이 SSE인지 socket.io인지`]
   ]
 };
 
@@ -1656,13 +1663,13 @@ const L4 = {
         `Weaviate 기반 노드로, 임베딩 서빙과 벡터 DB를 연결합니다. {ok} [[Genos VectorDB|flowise-nodes/components/deepsearfing]]`,
         `<b>Top K</b>: 가져올 청크 개수. <b>Search Type</b>: Similarity(코사인 유사도), Hybrid Search(벡터와 키워드를 Alpha 0~1 값으로 섞음), Max Marginal Relevance(비슷한 청크가 많을 때 서로 다른 내용을 고름). {ok}`,
         `<b>Weaviate Search Filter</b>: 메타데이터 조건을 JSON으로 넣어 검색 대상을 좁힙니다. 예: 특정 페이지(<code>i_page</code>)만 검색. {ok} [[검색 시 특정 페이지만 한정하기|flowise-nodes/components/deepsearfing/search-filter]]`,
-        `<b>Merge Retriever</b>: 여러 검색기 결과를 합치고 다시 검색(리랭킹)합니다. Similarity Threshold 이상만 반환, 반환 개수 K 기본 20. {ok} [[Genos Merge Retriever|flowise-nodes/components/mnc-merge-retriever]]`,
+        `<b>Merge Retriever</b>: 여러 검색기 결과를 합치고 임베딩 모델로 유사도를 다시 계산해 추립니다. Similarity Threshold(기본 0.8) 이상만 반환, 반환 개수 K 기본 20. {ok} [[Genos Merge Retriever|flowise-nodes/components/mnc-merge-retriever]]`,
         `기본 RAG 템플릿에 리랭킹이 기본으로 들어가는지, Top K·Alpha 기본값 {need}`
       ] },
     { h: `답변 체인`,
       items: [
         `<b>Unified RAG Chain</b>: 모델, 검색기, 프롬프트를 연결합니다. Memory를 연결하면 멀티턴(이전 대화로 질문을 다시 쓰는 Rephrase Prompt 사용), FAQ Retriever를 연결하면 검증된 답 우선 모드, Return Source Documents로 출처 반환, Add Meta Info로 파일명 같은 메타 정보를 모델에 전달합니다. {ok} [[Genos Unified RAG Chain|flowise-nodes/components/mnc-unified-rag-chain]]`,
-        `<b>Verified RAG Chain</b>: FAQ에서 검색되면 모델을 거치지 않고 등록된 답을 그대로 내보냅니다. 틀리면 위험이 큰 질문에 씁니다. {ok} [[MNC Verified RAG Chain Single Turn|flowise-nodes/components/mnc-verified-rag-chain-single-turn]]`,
+        `<b>Verified RAG Chain</b>: FAQ에서 검색되면 모델을 거치지 않고 등록된 답을 그대로 내보냅니다. 틀리면 위험이 큰 질문에 씁니다. {ok} 다만 이 노드 문서에는 v1.9.7 Flowise에 이 노드가 없으니 Unified RAG Chain(FAQ Retriever 연결)을 쓰라는 경고가 있습니다. {ok} [[MNC Verified RAG Chain Single Turn|flowise-nodes/components/mnc-verified-rag-chain-single-turn]]`,
         `<b>Max Context Character</b>: {context}에 넣을 최대 글자 수입니다. 넘으면 검색 결과를 뒤에서부터 하나씩 뺍니다. {ok} 청크가 길면 실제로 모델이 보는 문서 수가 줄어듭니다. {est}`,
         `<b>프롬프트 라이브러리</b>(도구 &gt; 프롬프트 라이브러리): 프롬프트를 테스트하고 버전 이력 중 하나를 운영 버전으로 적용합니다. {ok} [[프롬프트 엔지니어링|basic-tutorials/guides/prompt]]`,
         `<b>Agentic RAG</b>(튜토리얼): 찾은 문서의 적합성, 환각 여부, 질문과의 연관성을 모델이 다시 평가해 기준을 넘은 답만 내보내는 구성입니다. {ok} 모델 호출이 늘어 응답시간과 비용이 커집니다. {est} [[Agentic RAG|advanced-tutorials/guides/workflow/agentic_rag]]`
@@ -1740,7 +1747,9 @@ const L4 = {
     [`리랭킹`, `1차 후보를 정밀 모델로 다시 줄 세우기`, `Merge Retriever, 리랭킹 서빙·학습`, `기본 적용 여부와 비용`],
     [`Verified RAG`, `검증된 답이 있으면 그 답을 그대로 내보내는 방식`, `FAQ Retriever 연결, 모델 미경유`, `FAQ 작성·갱신 책임`],
     [`Max Context Character`, `모델에 넣을 근거 글자 수 한도`, `넘으면 뒤 결과부터 제외`, `긴 청크와의 충돌`],
-    [`질문 재구성`, `앞선 대화를 반영해 질문을 다시 쓰는 일`, `Memory 연결 시 Rephrase Prompt`, `멀티턴 품질 검수`]
+    [`질문 재구성`, `앞선 대화를 반영해 질문을 다시 쓰는 일`, `Memory 연결 시 Rephrase Prompt`, `멀티턴 품질 검수`],
+    [`임계값(threshold)`, `이 점수 이상만 통과시키는 기준선`, `Merge Retriever 기본 0.8, FAQ 구성의 코드 상수 0.8`, `누가 어디서 바꾸는지(화면 값인지 코드인지)`],
+    [`캐시`, `한 번 낸 결과를 저장해 두고 다시 쓰는 것`, `FAQ 구성 예시 코드의 faqCache`, `FAQ 수정이 답에 반영되는 시점`]
   ]
 };
 
@@ -1783,7 +1792,7 @@ const L5 = {
         `워크플로우 자체를 MCP 도구나 A2A 에이전트로 노출할 수 있고, 둘을 동시에 할 수도 있습니다. {ok} [[MCP 도구로 노출 설정하기|basic-tutorials/guides/mcp/mcp-expose-workflow]]`,
         `A2A는 tasks/send(동기), tasks/sendSubscribe(스트리밍), tasks/get(조회), tasks/cancel(취소)로 부르고, 'input-required' 상태로 사용자 확인을 받는 다중 턴을 지원합니다. 문서의 예시는 이체 처리 확인입니다. {ok} [[A2A 에이전트|basic-tutorials/guides/a2a]]`,
         `MCP 도구 <b>행위 라벨</b>: 읽기 전용, 파괴적, 멱등성, 외부 연동. <b>개인정보 유형</b>: 없음, 입력, 출력, 입출력. {ok} [[MCP 도구 라벨링|basic-tutorials/guides/mcp/mcp-tool-labeling]]`,
-        `<b>에이전트 게이트웨이</b>는 MCP 서버·A2A 에이전트 호출마다 비상 차단, 허용 여부, 분당 호출 한도를 판단합니다. 라벨별로 파괴적·외부 연동 도구를 차단할 수 있고, 차단이 허용보다 우선합니다. 라벨이 없는 도구는 라벨 정책에 걸리지 않습니다. {ok} [[에이전트 게이트웨이|basic-tutorials/guides/a2a/gateway]]`,
+        `<b>에이전트 게이트웨이</b>는 MCP 서버·A2A 에이전트 호출마다 비상 차단, 허용 여부, 분당 호출 한도를 판단합니다. 라벨별로 파괴적·외부 연동 도구를 차단할 수 있고, 차단이 허용보다 우선합니다. 라벨이 없는 도구는 라벨 정책에 걸리지 않습니다. {ok} v1.9.8 문서에는 라벨 없는 도구의 해석을 바꾸는 「MCP 행위 라벨 기본값」 설정이 있습니다. {need} [[에이전트 게이트웨이|basic-tutorials/guides/a2a/gateway]]`,
         `개인정보 도구가 실행된 대화 턴은 서비스 라우터 규칙(<code>x-genos-mcp-tool-pii</code> 헤더)으로 외부 모델 리비전 호출을 막을 수 있습니다. {ok}`,
         `이벤트 웹훅은 실패해도 재발송(재시도)을 하지 않습니다. {ok} 도구 호출의 자동 재시도·중복 방지 방식과 범용 사람 승인 단계 {need}`
       ] }
@@ -1854,7 +1863,9 @@ const L5 = {
     [`A2A`, `에이전트끼리 일을 주고받는 표준 방식`, `워크플로우를 A2A 에이전트로 노출, input-required`, `확인 단계가 필요한 업무`],
     [`멱등성`, `같은 요청을 여러 번 보내도 결과가 같은 성질`, `MCP 도구 행위 라벨 중 하나`, `중복 등록 방지 책임`],
     [`에이전트 게이트웨이`, `에이전트 호출을 허용·차단·한도로 통제하는 관문`, `접근 정책 관리, 모니터링, 비상 차단`, `정책 담당자와 차단 절차`],
-    [`Shadow`, `사용자에게는 기존 답을 주고 새 모델도 몰래 같이 돌려 비교하는 방식`, `서비스 라우터 Shadow 모드`, `모델 교체 전 검증 기간`]
+    [`Shadow`, `사용자에게는 기존 답을 주고 새 모델도 몰래 같이 돌려 비교하는 방식`, `서비스 라우터 Shadow 모드`, `모델 교체 전 검증 기간`],
+    [`JSON-RPC`, `어떤 기능을 어떤 인자로 부르는지를 JSON으로 적는 호출 방식`, `A2A의 tasks/send·tasks/get·tasks/cancel`, `상대 에이전트가 같은 규격인지`],
+    [`도구 호출 파서`, `모델 출력에서 도구 호출 지시를 읽어 내는 해석기`, `서빙 인자 --tool-call-parser(hermes, pythonic 등)`, `모델을 바꾸면 에이전트 동작을 다시 검증하는지`]
   ]
 };
 
@@ -2015,7 +2026,7 @@ const L7 = {
         `<b>코드 서빙</b>: 저장소는 내부 Gitea(기본) 또는 외부 Git. 커밋을 골라 리비전(도커 이미지, 인스턴스 타입, GPU, 복제본, 브랜치, 커밋 해시, 빌드·시작 커맨드, 환경 변수)을 만들고 배포 신청 → 결재 순서입니다. 문서는 '폐쇄된 로컬 네트워크 환경에서도 Git 형상 관리'를 강조합니다. {ok} [[코드 서빙 배포|basic-tutorials/guides/development/code_serving/deploy_code_serving]]`,
         `<b>GenOS 라이브러리(import genos)</b>: PyPI 패키지를 올려 두고 코드 스페이스·워크플로우에서 import합니다. 오프라인 환경용입니다. {ok} [[GenOS 라이브러리|basic-tutorials/guides/development/import-genos]]`,
         `<b>리소스 관리</b>: 도커 이미지(서빙 엔진 지정), PyPI(whl), NPM, JAR 패키지를 관리자가 올립니다. {ok} [[도커 이미지 관리|admin-management/settings/resource/docker]]`,
-        `<b>파이썬 FastAPI 앱과 채팅 연동</b>: Flowise로 만들기 어려운 요구를 파이썬으로 구현해 채팅 앱에 연결하는 방법이 문서에 있습니다. {ok} [[파이썬 코드 기반 FastAPI 앱과 GenOS 채팅 연동하기|advanced-tutorials/guides/workflow/mocking-flowise]]`
+        `<b>파이썬 FastAPI 앱과 채팅 연동</b>: Flowise로 만들기 어려운 요구를 파이썬으로 구현해 채팅 앱에 연결하는 방법이 문서에 있습니다. {ok} 문서 이름은 「파이썬 코드 기반 FastAPI 앱과 GenOS 채팅 연동하기」이고, 2026-12-14 현재 기존 주소가 없어져 옮겨진 위치를 확인해야 합니다. {need}`
       ] },
     { h: `개발망 → 운영망 이관`,
       intro: `문서는 개발망과 운영망이 보안상 분리된 환경을 전제로 합니다.`,
@@ -2114,7 +2125,8 @@ const L7 = {
     [`브리지 Git`, `두 망이 함께 접근하는 중간 저장소`, `이관 아티팩트가 오가는 경로`, `고객 망 정책 허용 여부`],
     [`whl · PyPI 패키지`, `파이썬 라이브러리 설치 파일`, `관리 &gt; 리소스 &gt; PyPI 패키지에 업로드`, `폐쇄망 반입 목록`],
     [`이벤트 웹훅`, `일이 생기면 다른 시스템에 자동으로 알리는 연결`, `알림을 외부 URL로 POST, 재발송 없음`, `수신 엔드포인트 준비 주체`],
-    [`configmap · 롤아웃`, `서비스 설정값 묶음 · 설정 반영을 위해 다시 띄우는 일`, `전파 헤더 등 운영 설정`, `변경 시 짧은 중단 여부`]
+    [`configmap · 롤아웃`, `서비스 설정값 묶음 · 설정 반영을 위해 다시 띄우는 일`, `전파 헤더 등 운영 설정`, `변경 시 짧은 중단 여부`],
+    [`서명 검증`, `받은 요청이 진짜 발신자가 보낸 것인지 확인하는 방법`, `이벤트 웹훅에는 서명 헤더가 없음(X-GenOS-Event: 1만 있음)`, `수신 서버가 발신지를 확인하는 방법`]
   ]
 };
 
@@ -2146,8 +2158,8 @@ const L8 = {
       items: [
         `<b>스케일 아웃</b>: 서빙 리비전을 여러 개 두고 대표 리비전의 트래픽을 비율로 나눕니다. {ok} [[모델 서빙 스케일 아웃|basic-tutorials/guides/llm/serving-scaleout]]`,
         `<b>실행 확장(HA)</b>: 리비전 하나를 여러 인스턴스로 늘립니다. 고정(개수 지정) 또는 자동(부하 신호: 큐 또는 CPU). 인스턴스마다 GPU를 추가로 점유합니다. {ok} [[모델 서빙 실행 확장(HA)|basic-tutorials/guides/llm/model-serving-ha]]`,
-        `<b>콜드 스타트</b>: vLLM 기반 LLM 계열은 새 인스턴스가 일을 시작하기까지 실측 6~8분이 걸리고, 준비 결과를 공유하거나 미리 올려 두는 기능(핫 로드)은 없습니다. 몰리는 시간 전에 최소 개수를 올려 두는 것이 사실상 유일한 대응입니다. {ok}`,
-        `<b>LLM 계열은 큐 신호가 거의 생기지 않습니다.</b> 게이트웨이가 한 리비전에 동시에 보내는 요청 수는 '최대 동시 실행 수'(1~200, 기본 10)로 제한되는데 엔진은 기본 수백 건을 한꺼번에 처리하므로 대기열이 안 생깁니다. 이 값을 200까지 올려도 마찬가지라고 문서에 적혀 있습니다. 문서의 사내 챗봇 시나리오는 '고정' 방식을 권합니다. {ok}`,
+        `<b>콜드 스타트</b>: vLLM 기반 LLM 계열은 새 인스턴스가 일을 시작하기까지 실측 6~8분이 걸리고(v1.9.6 문서. v1.9.8 문서는 "수 분"으로 표기), 준비 결과를 공유하거나 미리 올려 두는 기능(핫 로드)은 없습니다. 몰리는 시간 전에 최소 개수를 올려 두는 것이 사실상 유일한 대응입니다. {ok}`,
+        `<b>LLM 계열은 큐 신호가 거의 생기지 않습니다.</b> 게이트웨이가 한 리비전에 동시에 보내는 요청 수는 '최대 동시 실행 수'(v1.9.6 문서 기준 1~200, 기본 10. v1.9.8 문서는 1~3,000, 기본 200)로 제한되는데 엔진은 기본 수백 건을 한꺼번에 처리하므로 대기열이 안 생깁니다. 이 값을 올리는 것은 해법이 아니라고 문서에 적혀 있습니다. 문서의 사내 챗봇 시나리오는 '고정' 방식을 권합니다. {ok}`,
         `<b>워크플로우 리비전</b>: 복제본, 최대 큐 크기, 최대 동시 실행 수를 따로 정합니다. {ok}`,
         `<b>멀티터넌트 서빙</b>: 기반 모델 하나에 업무별 LoRA 어댑터를 얹어 씁니다. {ok} 모델을 여러 개 띄우는 것보다 GPU를 아낄 수 있습니다. {est}`
       ] },
@@ -2223,7 +2235,7 @@ const L8 = {
     { id: `q1`, k: `개념 설명`, t: `동시 사용자, 동시 요청, 토큰, 첫 토큰 시간을 구분해 설명하고, 고객에게 받아야 할 정보를 적어 보세요.`,
       rubric: `동시 사용자(등록·접속)와 같은 순간 처리 중인 요청 수(동시 요청)는 다름. 토큰: 모델이 읽고 쓰는 글자 조각 단위, 비용·속도 단위(GenOS 크레딧·요금도 100만 토큰 기준). 첫 토큰 시간: 질문 후 첫 글자가 나오기까지(검색 + 입력 처리), 전체 시간은 답 길이에 비례. 받을 정보: 사용자 규모와 피크 시간대, 업무 유형, 질문·문서·답변 길이, 응답 기준(첫 토큰/전체, p95), 판정 방법.` },
     { id: `q2`, k: `원인 분석`, t: `LLM 서빙의 실행 확장을 '자동(큐 신호)'으로 설정했는데, 요청이 몰려도 인스턴스가 늘지 않습니다. 문서 기준으로 이유를 설명하고 대안을 적어 보세요.`,
-      rubric: `이유: 큐 신호는 엔진이 처리에 들어가지 못하고 기다리는 요청 수인데, 게이트웨이가 리비전에 보내는 동시 요청은 최대 동시 실행 수(기본 10, 최대 200)로 제한되고 vLLM 계열 엔진은 기본 수백 건을 한꺼번에 처리 → 대기열이 생기지 않아 신호가 0. 최대 동시 실행 수를 200으로 올려도 같음(문서 확인). CPU 신호도 GPU 연산이라 잘 오르지 않음. 대안: 고정 방식으로 업무 시간 개수 지정, 몰리기 전 최소 개수 상향(콜드 스타트 6~8분), 스케일 아웃(리비전 분배). Triton은 큐 신호가 잘 동작.` },
+      rubric: `이유: 큐 신호는 엔진이 처리에 들어가지 못하고 기다리는 요청 수인데, 게이트웨이가 리비전에 보내는 동시 요청은 최대 동시 실행 수(v1.9.6 문서 기본 10·최대 200, v1.9.8 문서 기본 200·최대 3,000)로 제한되고 vLLM 계열 엔진은 요청을 묶어 한꺼번에 처리 → 대기열이 생기지 않아 신호가 0. 최대 동시 실행 수를 올리는 것은 해법이 아님(문서 확인). CPU 신호도 GPU 연산이라 잘 오르지 않음. 대안: 고정 방식으로 업무 시간 개수 지정, 몰리기 전 최소 개수 상향(콜드 스타트 6~8분), 스케일 아웃(리비전 분배). Triton은 큐 신호가 잘 동작.` },
     { id: `q3`, k: `PM 판단`, t: `고객 RFP에 "동시 사용자 300명, 응답 3초 이내"가 있습니다. 바로 답하지 않고 무엇을 구체화하며, 견적과 검수에 어떤 가정을 두겠습니까?`,
       rubric: `구체화: 300명이 등록·동시 접속·동시 요청 중 무엇인지, 대상 업무(FAQ/RAG/에이전트), 3초가 첫 토큰인지 전체인지·평균인지 p95인지, 질문·문서·답변 길이, 부하 패턴(램프업·지속·피크 시간), 시험 환경(GPU·모델·버전·HA). 견적 가정: 동시 요청 환산치, 모델 크기와 GPU 장수(권장 VRAM 참고), HA 고정 운영 시간표, 외부 API 여부. 검수: 합의한 부하 시나리오와 판정 기준, 시험 횟수, 미달 시 조치. 콜드 스타트 6~8분과 큐 신호 한계를 운영 리스크로 명시.` }
   ],
@@ -2231,7 +2243,7 @@ const L8 = {
     `스케일 아웃: 리비전 여러 개, 대표 리비전 트래픽 비율 분배.`,
     `실행 확장(HA): 리비전을 여러 인스턴스로, 고정 또는 자동(큐·CPU 신호), 인스턴스마다 GPU 추가 점유, 리비전 상세 기본 정보에서 HA 수정.`,
     `콜드 스타트: vLLM 기반 LLM 계열 실측 6~8분, Triton은 수십 초~수 분, 핫 로드 기능 없음, 최소 개수 사전 상향이 사실상 유일한 대응.`,
-    `큐 신호: LLM 계열은 최대 동시 실행 수(1~200, 기본 10)보다 엔진 배칭이 커서 거의 안 생김, 200으로 올려도 같음. Triton은 잘 동작. 사내 챗봇 시나리오는 고정 권장.`,
+    `큐 신호: LLM 계열은 최대 동시 실행 수(v1.9.6 문서 1~200·기본 10, v1.9.8 문서 1~3,000·기본 200)보다 엔진 배칭이 커서 거의 안 생김, 값을 올려도 해법이 아님. Triton은 잘 동작. 사내 챗봇 시나리오는 고정 권장.`,
     `워크플로우 리비전: 복제본, 최대 큐 크기, 최대 동시 실행 수.`,
     `GPU 할당량: 관리 그룹 단위, 유형 Training·Serving·Codespace, 독점·vGPU·MIG, 사용/최대 표시. HAMi vGPU는 클러스터에 HAMi 설치 필요.`,
     `권장 VRAM 예: Qwen3-235B-A22B 640GB. 멀티터넌트 서빙: 기반 모델 + LoRA 어댑터.`,
@@ -2246,7 +2258,9 @@ const L8 = {
     [`실행 확장(HA)`, `같은 모델을 여러 개 띄워 나눠 처리`, `고정·자동, 인스턴스마다 GPU 점유`, `시간대별 운영 계획`],
     [`콜드 스타트`, `새로 띄운 모델이 일을 시작하기까지 걸리는 준비 시간`, `vLLM 계열 6~8분, 핫 로드 없음`, `아침 피크 대응`],
     [`GPU 할당량 · vGPU · MIG`, `그룹별 GPU 배정 · GPU 한 장 나눠 쓰기 · 하드웨어 분할`, `운영 &gt; 할당량 &gt; GPU`, `학습과 서빙 GPU 분리`],
-    [`월 예산`, `모델 하나가 한 달에 쓸 수 있는 크레딧 상한`, `서빙 리비전·외부 API 설정`, `소진 시 서비스 영향`]
+    [`월 예산`, `모델 하나가 한 달에 쓸 수 있는 크레딧 상한`, `서빙 리비전·외부 API 설정`, `소진 시 서비스 영향`],
+    [`KEDA · Prometheus`, `부하 지표를 보고 실행 개수를 조절하는 기능 · 지표를 모으는 도구`, `실행 확장(HA) 자동 모드의 전제, 큐 신호의 출처`, `표준 설치 구성에 포함되는지`],
+    [`HAMi`, `GPU 한 장을 여러 작업이 나눠 쓰게 하는 도구`, `vGPU 분할(코어%·메모리%)`, `메모리 상한을 넘은 작업이 종료될 때의 영향`]
   ]
 };
 
@@ -3473,6 +3487,302 @@ function qHTML(n, q, i){
   </div>`;
 }
 
+/* ---------- 기술 심화 (2026-12-14 추가). 회차 번호 → 내용. 토큰과 링크 규칙은 회차 콘텐츠와 같음 ---------- */
+const DEEP = {
+  2: {
+    basis: `공식 문서 2026-12-14 확인. 워크플로우·채팅·서빙 API 쪽은 보관본(2026-10 ~ 11 수집)으로 읽어 최신 판인지 확인이 필요합니다.`,
+    blocks: [
+      { h: `입구별 요청·응답 규격`,
+        table: { head: [`입구`, `요청 핵심`, `응답과 스트리밍`, `문서 기준`],
+          rows: [
+            [`워크플로우 API`, `<code>POST …/api/gateway/workflow/{workflow_id}/run/v2</code>, 본문 <code>question</code>, <code>stream</code>(선택), <code>chatId</code>(선택). 상태 확인은 <code>GET …/healthcheck</code>`, `<code>code</code>(0이면 성공), <code>errMsg</code>, <code>data</code> 안에 <code>text</code>, <code>sourceDocuments</code>, <code>chatId</code>, <code>chatMessageId</code>, <code>sessionId</code>. 스트리밍은 <code>token: </code> 줄이 이어지고 마지막 <code>result: </code> 줄에 전체 JSON {ok}`, `보관본 2026-10-23`],
+            [`서빙 API`, `<code>GET /v1/models</code>, <code>POST /v1/chat/completions</code>. OpenAI 형식 <code>messages</code>`, `<code>choices[0].message.content</code>. 스트리밍은 <code>data: {json}</code> 줄, <code>data: [DONE]</code>으로 끝 {ok}`, `보관본 2026-11-24`],
+            [`서비스 라우터`, `엔드포인트 이름은 소문자·숫자·-·_ 30자 이내. 유형별 경로 <code>/v1/chat/completions</code>, <code>/v1/rerank</code>, <code>/v1/embeddings</code>`, `뒤에 묶인 리비전의 응답. 코드 서빙은 고정 경로 없음 {ok}`, `보관본 2026-10-22`]
+          ] },
+        items: [
+          `문서에 없는 것: 오류 <code>code</code> 목록, 인증 키의 분당 사용 한도 기본값, 제한 시간, 요청 크기 상한, 재시도 규칙. {need}`
+        ],
+        pm: `오류 코드 목록이 문서에 없으므로 연동 설계서의 오류 처리 표는 개발팀 확인 없이 채울 수 없습니다. 워크플로우 API와 서빙 API는 시스템 단위 키, 채팅 API는 사용자 단위 토큰이라는 차이가 "누가 물었는지에 따라 다르게 답한다"는 요구의 출발점입니다.` },
+      { h: `요청을 따라가는 헤더와 이용 로그`,
+        items: [
+          `<code>x-genos-session-id</code>: 멀티턴 대화 묶음. <code>chatId</code>와 같은 값을 넣습니다. {ok}`,
+          `<code>x-genos-trace-id</code>: 요청마다 새 uuid4. 이용 로그의 행을 묶고 채팅 피드백을 등록할 때 <code>trace_id</code>로 씁니다. {ok}`,
+          `<code>x-genos-user-id</code>: 이용 로그에 사용자를 표시합니다. {ok}`,
+          `모델 서빙 「이용 로그」(v1.9.7): 열은 요청 ID, POD ID, IP, 세션 ID, 등록일시, 소요 시간, 결과. 조회 기간은 최대 2주, CSV로 받고, 행을 누르면 Langfuse Trace가 열립니다. {ok} [[서빙 로그 확인|advanced-tutorials/guides/serving/api-log]]`,
+          `대기 시간과 추론 시간이 따로 나오는지, 2주가 지난 기록의 보관 {need}`
+        ],
+        pm: `고객 시스템이 <code>x-genos-trace-id</code>를 보내고 자기 로그에도 남기도록 연동 요구사항에 넣어 두면, "어제 3시쯤 느렸다"를 요청 한 건으로 좁힐 수 있습니다.` },
+      { h: `채팅 API 경로는 기록이 둘로 갈립니다`,
+        table: { head: [`기록`, `경로`, `스트리밍`, `읽은 시점`],
+          rows: [
+            [`A`, `<code>/api/genportal</code> 아래 <code>/auth/login</code>, <code>/chat-service/info</code>, <code>/chat</code>, <code>/chat-service/feedback</code>`, `SSE`, `2026-11 초 열람(위 ③의 표)`],
+            [`B`, `<code>/app/api/chat</code> 아래 <code>/auth/login</code>, <code>/chat/info?chat_endpoint=</code>, <code>/chat/v2/query/{endpoint}</code>, <code>/chat/feedback/v2</code>`, `socket.io(<code>/workflow/{workflow_id}/socket.io</code>, 이벤트 start·token·sourceDocuments·end)`, `문서 보관본 2026-10-23`]
+          ] },
+        items: [
+          `보관본 날짜가 더 이르므로 B가 이전 판, A가 이후 판일 가능성이 있습니다. {est} 오늘은 최신 판을 직접 읽지 못했습니다. {need}`,
+          `두 기록에 공통인 것: 로그인으로 access_token과 refresh_token을 받고, 성공 여부는 본문 <code>code</code>로 보며, 피드백은 <code>trace_id</code>로 답변과 연결합니다(<code>thumbs</code>: up, down, none). {ok}`
+        ],
+        pm: `고객 포털에 채팅을 붙이는 견적을 내기 전에 "현장에 설치된 버전에서 어느 규격인가"를 먼저 확인합니다. 스트리밍 방식에 따라 고객 포털 쪽 개발 방식이 달라지고, 버전을 올릴 때 연동 코드를 고쳐야 할 수 있습니다.` },
+      { h: `인증 키 없이 호출의 정확한 범위 (v1.9.8)`,
+        items: [
+          `인증 정보가 없는 요청만 키 검증을 건너뜁니다. 인증 헤더가 있으면 평소대로 검증합니다. A2A 호출은 워크플로우 설정을 따릅니다. {ok} [[인증 키 없이 호출|admin-management/settings/anonymous-call]]`,
+          `켜면 멈추는 것: 호출자 식별, 호출자별 통제, 사용량 집계, 크레딧 차감. 서빙 리비전의 월 예산은 계속 적용됩니다. {ok}`,
+          `켜고 끌 때 모두 결재가 필요하고, 게이트웨이 캐시 때문에 반영에 수 초가 걸립니다. {ok}`
+        ],
+        pm: `내부망 연동을 쉽게 하려고 켜면 부서별 사용량 보고와 과금 근거가 사라집니다. 사용량 보고가 요구사항에 있는 사업에서는 켜지 않는 것을 기본으로 합니다.` }
+    ]
+  },
+  3: {
+    basis: `공식 문서 2026-12-14 확인. 전처리기 코드 쪽은 기준 버전 v1.9.7, 용어사전은 v1.9.8입니다.`,
+    blocks: [
+      { h: `청크 하나에 담기는 것`,
+        intro: `기본 제공 적재용 전처리기 코드가 청크마다 내보내는 항목입니다. {ok} 항목 이름의 뜻은 문서에 풀이가 없어 이름으로 짐작했습니다. {est}`,
+        table: { head: [`묶음`, `항목`, `어디에 쓰이나`],
+          rows: [
+            [`본문`, `<code>text</code>, <code>n_char</code>, <code>n_word</code>, <code>n_line</code>`, `검색 대상, 컨텍스트 글자 수 계산`],
+            [`쪽 위치`, `<code>i_page</code>, <code>e_page</code>, <code>n_page</code>, <code>chunk_bboxes</code>`, `출처의 쪽 표시, 쪽 단위 검색 필터, 원문 영역 강조`],
+            [`순번`, `<code>i_chunk_on_page</code>, <code>n_chunk_of_page</code>, <code>i_chunk_on_doc</code>, <code>n_chunk_of_doc</code>`, `문서 안에서의 순서`],
+            [`문서 정보`, `<code>title</code>, <code>created_date</code>, <code>reg_date</code>, <code>media_files</code>, <code>appendix</code>`, `메타 정보 전달, 별지·별표 연결`]
+          ] },
+        pm: `"출처에 몇 쪽인지 보여 달라"는 요구의 재료는 데이터에 있습니다. 화면이 어떻게 보여 주는지는 앱 기능이라 따로 확인합니다. 맞춤 전처리기를 만들 때 이 구성을 지키지 않으면 출처 표시와 필터가 동작하지 않을 수 있습니다. {est}` },
+      { h: `전처리기별 청크 나누는 방식 (v1.9.7 비교표)`,
+        table: { head: [``, `첨부용`, `변환용`, `적재용 지능형`],
+          rows: [
+            [`청커`, `HybridChunker(토큰 제한 없음)`, `GenosBucketChunker(2,000 토큰)`, `GenosBucketChunker(0 = 무제한)`],
+            [`전략`, `레이아웃 병합`, `섹션 + 토큰 병합`, `순수 섹션 분할`],
+            [`빈 문서`, `예외 발생`, `예외 발생`, `더미 텍스트 삽입`],
+            [`이미지 옵션`, `고정`, `고정`, `동적(save_images, include_wmf)`]
+          ] },
+        items: [
+          `레이아웃 인식 분류는 11종이고 머리글·바닥글은 본문 청크에서 뺍니다. 표는 병합 셀과 여러 줄 머리글까지 Markdown과 HTML로 복원합니다. {ok} [[Genos Doc Parser 개념 및 코드 소개|admin-management/settings/resource/basic_preprocessor_for_rag/intro]]`,
+          `OCR은 쪽 전체가 아니라 글자가 깨진 것으로 감지된 영역에만 돌립니다(PaddleOCR, 한국어). 깨진 글자 표시가 10개를 넘으면 깨진 문서로 봅니다. OCR 서버 주소는 사이트마다 넣는 값입니다. {ok}`,
+          `목차와 메타데이터 보강에 쓰는 모델은 기본 코드에 Mistral-Small-3.1-24B로 적혀 있습니다. {ok} 현장마다 어떻게 지정하는지 {need}`,
+          `별지·별표는 정규식(별지, 별표, 장부)으로 찾아 첨부 파일 이름과 맞춥니다. {ok}`,
+          `첨부용의 글자 수 분할(기본 chunk_size 1000, chunk_overlap 100)이 위 표의 "토큰 제한 없음"과 어떤 순서로 적용되는지 {need}`
+        ],
+        pm: `지능형 적재는 문서마다 레이아웃 인식, 표 복원, 부분 OCR, 모델 호출이 일어납니다. 초기 적재 일정은 문서 수가 아니라 쪽 수와 스캔본 비율로 잡습니다. 보강용 모델 서빙이 현장에 있어야 하므로 폐쇄망에서는 그 모델도 반입 대상인지 확인합니다.` },
+      { h: `용어사전과 버전 보관의 한도`,
+        items: [
+          `용어사전 하나가 검색용 벡터 인덱스 하나입니다. 임베딩 모델을 바꾸면 전체를 다시 색인합니다. 기본 토크나이저는 kagome_kr입니다. {ok} [[용어사전|basic-tutorials/guides/data/glossary]]`,
+          `용어사전 한도: 이름 64자, 설명 1,024자, 대표어 255자, 값 1,024자, 업로드 5,000행·10MB. {ok}`,
+          `AI 드라이브에서 덮어쓰면 주 버전이 올라가고, 시스템 재적재나 임베딩 변경은 버전을 만들지 않습니다. {ok} 보관 수치(고정하지 않은 버전 30일, 최대 100개, 영구 보관 드라이브당 200개)는 문서가 길어 일부를 요약으로 읽었습니다. {need}`,
+          `"재적재 대상"으로 표시만 된 문서의 예전 청크가 검색되는지는 문서에 없습니다. {need}`
+        ],
+        pm: `임베딩 모델 교체는 문서와 용어사전을 모두 다시 색인하는 작업입니다. 교체 일정에 재색인 시간과 그동안 검색에서 빠지는 문서의 영향을 넣습니다.` }
+    ]
+  },
+  4: {
+    basis: `공식 문서 2026-12-14 확인. 노드 문서의 기준 버전은 v1.9.7 ~ v1.9.8, Genos VectorDB와 AI 드라이브 쪽은 보관본(2026-11-05)입니다.`,
+    blocks: [
+      { h: `노드의 기본값`,
+        table: { head: [`노드`, `값`, `기본`, `비고`],
+          rows: [
+            [`Genos VectorDB`, `Weaviate Metadata Keys`, `i_page, file_name, file_path, doc_id`, `doc_id와 security_level은 설정과 관계없이 돌아옴 {ok}`],
+            [`Genos VectorDB`, `Top K, Alpha`, `문서에 없음`, `Alpha의 어느 끝이 키워드인지도 문서에 없음 {need}`],
+            [`Merge Retriever`, `Similarity Threshold / K`, `0.8 / 20`, `임계 이상만 남김 {ok}`],
+            [`Unified RAG Chain`, `Max Context Character`, `7000`, `넘으면 뒤 결과부터 제거 {ok}`],
+            [`Unified RAG Chain`, `Add Meta Info / Return Source Documents`, `['file_name'] / 켜짐`, `{ok}`],
+            [`Unified RAG Chain`, `FAQ Answer Key`, `pageContent`, `FAQ Retriever를 연결할 때 {ok}`]
+          ] },
+        items: [
+          `Weaviate 자체의 규칙은 Alpha 1이 벡터만, 0이 키워드만입니다. {gen} GenOS 노드가 같은 방향인지는 화면 설명이나 개발팀으로 확인합니다. {need}`,
+          `Merge Retriever의 재정렬은 문서상 Embeddings 모델로 질문과 문서의 유사도를 다시 계산하는 방식입니다. 전용 리랭킹 서빙을 부르는지는 문서에 없습니다. {need} [[Genos Merge Retriever|flowise-nodes/components/mnc-merge-retriever]]`,
+          `Unified RAG Chain의 Ground Truth Retriever는 평가 전용입니다. 찾은 정답은 모델에 보내지 않고 트레이스 메타데이터에 저장합니다. {ok}`
+        ],
+        pm: `고객에게 "리랭킹을 적용했다"고 말하기 전에 리랭킹 모델인지 임베딩 유사도 재계산인지 구분합니다. Alpha의 방향을 모른 채 값을 조정하면 반대로 움직이므로 튜닝 전에 방향부터 확인합니다.` },
+      { h: `검색 필터 문법과 실패 동작 (v1.9.8)`,
+        items: [
+          `형식: <code>{"operator": "Equal", "target": {"property": "i_page"}, "value": 22}</code>. 연산자는 Equal, And, Or이고 And와 Or는 <code>filters</code> 배열로 조건을 묶습니다. {ok} [[검색 시 특정 페이지만 한정하기|flowise-nodes/components/deepsearfing/search-filter]]`,
+          `문서에 나오는 속성: i_page, file_name, file_path, doc_id, security_level. {ok}`,
+          `JSON이 잘못되면 오류가 납니다. 반면 <b>벡터 DB에 없는 속성을 쓰면 그 조건은 조용히 버려지고 필터 없이 검색합니다.</b> {ok}`,
+          `요청마다 필터를 바꾸는 방법은 이 문서에 없습니다. {need}`
+        ],
+        pm: `속성 이름을 한 글자 틀리면 오류가 아니라 전체 문서를 검색합니다. 그래서 부서별 접근 통제를 필터로 구현하면 안 됩니다. 접근 통제는 보안등급으로 하고, 검수 항목에 "잘못된 속성 이름을 넣었을 때의 결과"를 넣습니다.` },
+      { h: `처리 순서와 7,000자 계산`,
+        items: [
+          `문서가 적은 순서: 멀티턴이면 질문 재구성 → FAQ가 맞으면 모델 없이 답 → 아니면 검색 → 7,000자에 맞을 때까지 결과를 뒤에서부터 하나씩 제거 → 프롬프트 → 모델 → 출처. {ok}`,
+          `검색과 FAQ 확인 중 무엇이 먼저인지, 재정렬이 어디서 일어나는지는 적혀 있지 않습니다. {need}`,
+          `계산 예: 청크가 평균 1,000자면 7개쯤 들어갑니다. 지능형 전처리기가 만든 5,000자짜리 섹션이 하나 끼면 1~2개만 들어갑니다. Top K를 올려도 모델이 실제로 보는 근거는 7,000자에서 잘립니다. {gen}`
+        ],
+        pm: `Top K, 청크 크기, Max Context Character는 따로 정할 수 없는 한 묶음입니다. 품질 기준을 합의할 때 세 값을 함께 적습니다.` },
+      { h: `FAQ 경로가 바뀌었습니다`,
+        items: [
+          `Verified RAG Chain Single Turn 문서에 "v1.9.7 Flowise에는 이 노드가 없으니 Unified RAG Chain을 쓰라"는 경고가 있습니다. {ok}`,
+          `FAQ가 있는 RAG 구성 문서(기준 버전 v1.9.8, 제목은 Agentflow 3.1.3): FAQ 에이전트가 FAQ DB를 검색하고 Custom Function이 코드 상수 <code>THRESHOLD = 0.8</code>로 판정합니다. 미달이면 RAG 에이전트로 넘깁니다. {ok} [[FAQ가 있는 RAG 구성|basic-tutorials/guides/workflow/faq-rag-v1.6.3.0]]`,
+          `같은 문서의 예시 코드는 질문을 키로 답을 저장하는 캐시(<code>faqCache</code>)를 씁니다. 캐시를 비우는 방식은 적혀 있지 않습니다. {ok} FAQ 답을 고친 뒤에도 예전 답이 나갈 가능성이 있습니다. {est}`,
+          `FAQ 메타데이터(v1.9.7): JSON 객체만, 16KB 한도. CSV는 2열 또는 3열, UTF-8 필수, 한 행이라도 틀리면 파일 전체를 거부합니다. 메타데이터만 고치면 다시 임베딩하지 않습니다. {ok} [[FAQ 메타데이터|basic-tutorials/guides/data/faq-metadata]]`
+        ],
+        pm: `이 구성에서 "FAQ 일치 기준을 바꿔 달라"는 요구는 설정 변경이 아니라 워크플로우 코드 수정입니다. "수정했는데 과거 답이 나온다" 사례의 원인 후보에 캐시를 추가합니다.` },
+      { h: `보안등급과 첨부 문서가 검색에 걸리는 방식`,
+        items: [
+          `사용자의 유효 등급은 관리 그룹, 역할, 사용자 지정 등급 중 가장 높은 것입니다. 그보다 높은 문서는 검색 단계에서 빠져 컨텍스트에 들어가지 않습니다. {ok} [[AI 드라이브|basic-tutorials/guides/data/ai-drive]]`,
+          `에이전트플로우의 RetrieverTool이 요청 사용자의 등급을 검색에 넘기는 동작은 v1.9.1에서 고쳐졌습니다. {ok} 그 이전 버전 현장의 에이전트 경로 {need}`,
+          `채팅에 첨부한 문서의 전문이 모델 컨텍스트 창의 50%(기본) 안에 들어가면 전문을 쓰고, 넘으면 첨부 문서 안에서만 하이브리드 검색을 해 상위 청크를 씁니다. {ok}`
+        ],
+        pm: `등급이 다른 두 계정이 같은 질문을 했을 때 근거가 달라지는 것이 정상입니다. 검수는 "같은 질문, 다른 계정, 출처 비교"로 짭니다. "짧은 문서는 잘 답하는데 긴 보고서는 빠뜨린다"는 문의는 첨부 50% 경계를 먼저 봅니다.` }
+    ]
+  },
+  5: {
+    basis: `공식 문서 2026-12-14 확인. MCP 문서의 기준 버전은 v1.9.7 ~ v1.9.8, A2A는 보관본(2026-09-16), 에이전트 게이트웨이는 보관본(2026-12-02)입니다.`,
+    blocks: [
+      { h: `MCP 도구와 서버의 한도`,
+        table: { head: [`항목`, `값`],
+          rows: [
+            [`도구 제목 / 설명`, `4~64자 / 1,024자`],
+            [`환경 변수`, `키는 <code>MCP_TOOL_&lt;도구 ID&gt;_</code>로 시작, 도구당 32개. 암호화한 값은 덮어쓸 수만 있음`],
+            [`패키지`, `PyPI 패키지 메뉴의 whl. 코드가 쓰는 패키지를 모두 골라야 실행됨`],
+            [`서버당 도구 수`, `1~30`],
+            [`복제본`, `1~20 (기본 1)`],
+            [`최대 큐 크기 / 최대 동시 실행 수`, `1~5,000 (기본 1,000) / 1~3,000 (기본 200)`]
+          ] },
+        items: [
+          `도구를 고쳐도 이미 배포된 서버는 다시 배포하기 전까지 예전 코드로 동작합니다. {ok} [[MCP 서버 만들기|basic-tutorials/guides/mcp/mcp-server]]`,
+          `채팅 오류 문구로 원인을 구분합니다. 「현재 요청이 많아 잠시 후 다시 시도해 주세요.」는 큐가 가득 찬 것이고, 「대기 시간이 길어져 …」는 큐에서 기다리다 시간이 초과된 것입니다. {ok}`,
+          `전송 방식과 엔드포인트 형식, 도구 실행 제한 시간 {need}`
+        ],
+        pm: `운영 중 도구 변경은 서버 중지 → 결재 → 재배포를 거치므로 중단 시간이 따릅니다. 폐쇄망에서는 도구가 쓰는 패키지를 whl로 미리 반입합니다.` },
+      { h: `워크플로우를 MCP 도구로 노출할 때 (v1.9.8)`,
+        items: [
+          `워크플로우를 배포하면 유형이 WORKFLOW인 MCP 서버가 자동으로 생깁니다. 따로 배포·중지·삭제할 수 없고, 코드 서빙 워크플로우는 쓸 수 없습니다. {ok} [[MCP 도구로 노출 설정하기|basic-tutorials/guides/mcp/mcp-expose-workflow]]`,
+          `호출은 내부에서 <code>/run/v2</code>로 바뀝니다. <code>question</code>은 질문이 되고 나머지 인자는 <code>overrideConfig</code>로 들어갑니다. <b>호출할 때마다 새 chatId가 만들어집니다.</b> {ok}`,
+          `서버 생성이 실패해도 워크플로우 배포는 성공으로 끝나고 알림이 없습니다. 상태 확인에 실패한 서버도 목록에는 나오고 호출만 실패합니다. {ok}`,
+          `하위 에이전트가 모델을 부르면 호출 제한 시간을 60초 이상으로 잡으라고 문서가 권합니다. {ok}`
+        ],
+        pm: `이 경로로 부른 하위 워크플로우는 앞선 대화를 기억하지 못합니다. 맥락이 필요한 업무는 질문에 필요한 내용을 모두 담아 보내도록 설계합니다. "배포 성공"이 "도구 사용 가능"을 보장하지 않으므로 검수에 도구 목록 조회와 실제 호출을 넣습니다.` },
+      { h: `A2A 규격`,
+        items: [
+          `호출은 <code>POST /a2a/{agent_card_id}</code>(JSON-RPC), 스트리밍은 <code>POST /a2a/{agent_card_id}/stream</code>(SSE)입니다. 인증은 워크플로우 인증 키(64자)입니다. {ok} [[A2A 에이전트|basic-tutorials/guides/a2a]]`,
+          `작업 상태 7종: submitted, working, input-required, completed, failed, rejected, canceled. rejected는 배포되지 않은 워크플로우입니다. {ok}`,
+          `오류 코드: -32700, -32600, -32601, -32001(Task not found), -32002(Unsupported operation). {ok}`,
+          `하위 에이전트 키는 코드가 아니라 마스터 워크플로우 환경 변수 <code>A2A_AUTH_KEY_&lt;agent_card_id&gt;</code>에 둡니다. {ok}`,
+          `문서 안에서 카드 조회 경로가 두 가지로 적혀 있고, 이체 확인 시나리오는 시험용 클러스터에서 검증했다고 적혀 있습니다. {ok} 운영 환경에서의 동작 {need}`
+        ],
+        pm: `되돌릴 수 없는 업무에 쓰려면 PoC에서 중복 실행과 취소 동작을 직접 시험합니다.` },
+      { h: `에이전트 게이트웨이의 판정 순서`,
+        items: [
+          `① 비상 차단을 먼저 봅니다. 즉시 적용되어 진행 중인 응답도 끊습니다. {ok} [[에이전트 게이트웨이|basic-tutorials/guides/a2a/gateway]]`,
+          `② 허용 여부는 호출자 계층을 사용자 → 인증 키 → 관리 그룹 → 기본 설정 순서로 보고, 처음 결정을 내린 계층이 이깁니다. 한 계층 안에서는 도구별 → 행위 라벨별 → 기본 설정 순서이고, 라벨끼리는 차단이 우선합니다. {ok}`,
+          `③ 분당 호출 한도는 기본 한도와 도구별 한도가 함께 걸리면 더 엄격한 쪽이 적용됩니다. {ok}`,
+          `기본 설정을 "기본값"으로 두면 어떤 정책도 걸리지 않아 모든 호출이 통과합니다. {ok}`,
+          `<b>A2A 경로에서는 도구별·행위 라벨별 규칙이 적용되지 않습니다.</b> 기본 설정과 호출자 차단만 적용됩니다. {ok}`,
+          `개인정보 헤더는 두 가지입니다. <code>x-genos-mcp-tool-pii</code>(턴 단위, 약 10분)와 <code>x-genos-mcp-tool-pii-session</code>(대화 단위, 만료 없음). 값은 NONE, INPUT, OUTPUT, BOTH이고 호출자가 보낸 값은 무시합니다. {ok} [[MCP 도구 라벨링|basic-tutorials/guides/mcp/mcp-tool-labeling]]`,
+          `라벨이 없는 도구는 환경 설정의 「MCP 행위 라벨 기본값」(적용 / 미적용)에 따라 해석이 달라집니다. 정확한 의미는 문서에 없습니다. {need}`
+        ],
+        pm: `"파괴적 도구는 막는다"를 약속하려면 세 가지를 검수합니다. 모든 도구에 라벨이 붙었는가, 정책 기능이 켜져 있는가, A2A 경로로 같은 도구가 불리지 않는가. 기본 상태가 "전부 통과"이므로 정책 설계는 구축 범위에 넣어야 하는 작업입니다.` },
+      { h: `서빙 인자 읽는 법`,
+        intro: `권장 옵션 문서(보관본)의 인자입니다. 수집 과정에서 모델 이름이 빠져 어느 묶음이 어느 모델인지는 확인하지 못했습니다.`,
+        table: { head: [`인자`, `뜻`, `왜 보는가`],
+          rows: [
+            [`<code>--max-model-len</code>`, `한 요청의 입력과 출력을 합친 토큰 상한(문서 예: 32768, 100000, 430000)`, `클수록 메모리를 더 씀 {gen}. 채팅 첨부 50% 규칙의 기준`],
+            [`<code>--gpu-memory-utilization</code>`, `엔진이 미리 잡는 GPU 메모리 비율(문서 예: 0.9, 0.95) {gen}`, `vGPU 메모리%와 함께 정함`],
+            [`<code>--tool-call-parser</code>`, `모델 출력에서 도구 호출을 읽어 내는 방식(문서 예: hermes, pythonic)`, `에이전트와 MCP 도구에 필요. 모델마다 다름 {ok}`],
+            [`<code>--reasoning-parser</code>`, `추론 과정을 따로 떼어 내는 기능`, `문서 주석: 엔진 v0.9.0부터 지원, 끄는 인자는 v0.10.0에서 폐기 예정 {ok}`],
+            [`<code>--quantization</code>`, `가볍게 줄인 모델 사용`, `문서 주석: Hopper 이후 세대 GPU가 필요한 경우가 있음 {ok}`]
+          ] },
+        pm: `"에이전트가 도구를 부르지 못한다"는 문의는 워크플로우가 아니라 서빙 인자 문제일 수 있습니다. 인자는 엔진 이미지 버전에 묶여 있어 모델 교체 공수에 인자 검증이 들어갑니다.` }
+    ]
+  },
+  7: {
+    basis: `공식 문서 2026-12-14 확인. 기준 버전 v1.9.7입니다.`,
+    blocks: [
+      { h: `전파 헤더의 실제 설정`,
+        table: { head: [`configmap`, `키`, `읽는 곳`],
+          rows: [
+            [`<code>llmops-global-configmap</code>`, `<code>WORKFLOW_FORWARD_HEADERS</code>(허용), <code>WORKFLOW_FORWARD_HEADERS_DENY</code>(거부)`, `젠포털 API, 게이트웨이, 관리자 API`],
+            [`<code>llmops-container-services-configmap</code>`, `<code>WORKFLOW_FORWARD_HEADERS</code>`, `워크플로우`]
+          ] },
+        items: [
+          `쉼표로 구분하고 대소문자를 구분하지 않습니다. <code>*</code>는 전부, <code>prefix-*</code>는 접두어 일치입니다. 허용을 적용한 뒤 거부를 적용합니다. {ok} [[워크플로우 전파 헤더|admin-management/settings/workflow-forward-headers]]`,
+          `사용자 요청에서 절대 넘어가지 않는 것: <code>x-genos-</code> 접두어(식별 헤더 제외), <code>x-forwarded-</code>, <code>proxy-</code>, <code>authorization</code>, <code>cookie</code> 등. {ok}`,
+          `기본 허용: x-genos-user-id, x-genos-group-id, x-genos-auth-key-id, x-genos-session-id, x-genos-access-token, x-genos-loadtest-run-id. {ok}`,
+          `설정은 파드가 시작할 때 읽으므로 젠포털 API·게이트웨이·관리자 API 파드와 워크플로우 파드를 다시 띄워야 합니다. {ok}`,
+          `경로는 채팅 → 게이트웨이 → 워크플로우 → 도구·서빙입니다. MCP 서버까지 가는지는 문서에 적혀 있지 않습니다. {need}`
+        ],
+        pm: `"사번과 부서 코드를 업무 시스템 호출까지 넘겨 달라"는 요구는 추가 개발이 아니라 설정입니다. 다만 운영자 작업과 재시작 시간이 듭니다. authorization과 cookie는 넘어가지 않으므로 고객 SSO 토큰을 그대로 넘기는 구성은 되지 않습니다.` },
+      { h: `이벤트 웹훅 규격`,
+        items: [
+          `이벤트는 NT 코드 약 70종입니다(승인·배포, 시스템, 서비스 라우터, 보안등급, 부하 테스트, 크레딧·한도, 인증 키 등). 상태는 NS0001 발생, NS0002 취소, NS0003 완료·해제입니다. {ok} [[이벤트 웹훅|admin-management/settings/event-webhook]]`,
+          `페이로드 필드: event, event_id, occurred_at, type, type_name, status, title, message, resource_type, resource_id, resource_revision_id, details. occurred_at은 한국 시간이고 시간대 표기가 없습니다. {ok}`,
+          `요청 헤더는 Content-Type과 <code>X-GenOS-Event: 1</code>뿐입니다. 서명이나 비밀값 헤더는 없습니다. {ok}`,
+          `2xx와 3xx만 성공입니다. 실패해도 다시 보내지 않아 그 이벤트는 유실됩니다. {ok}`,
+          `수신 주소는 http·https만, 512자 이내이고 클러스터 내부·루프백 주소는 거부합니다. {ok}`,
+          `Slack과 Teams의 수신 웹훅은 형식이 달라 변환해 주는 중계가 필요합니다. n8n, Zapier, 자체 수신 서버는 직접 받습니다. {ok}`
+        ],
+        pm: `서명이 없으므로 발신지 확인은 허용 IP 같은 네트워크 수준에서 합니다. {gen} "승인 알림을 반드시 받아야 한다"는 요구에는 주기적으로 상태를 조회하는 보완 수단을 함께 제안합니다. Slack 알림 요구는 중계 구성 공수가 따로 듭니다.` },
+      { h: `서빙을 이루는 재료와 반입`,
+        table: { head: [`재료`, `정하는 것`, `세부`],
+          rows: [
+            [`도커 이미지`, `서빙 엔진`, `서빙 엔진은 vLLM, Triton, SGLang, Custom. 파일은 .tar와 .zip만 받고 .tar.gz는 거부. 쓰는 중인 이미지도 삭제가 막히지 않음 {ok}`],
+            [`인스턴스 타입`, `CPU와 메모리`, `GPU는 여기에 없음. 쓰는 중인 타입도 삭제가 막히지 않음 {ok}`],
+            [`GPU 할당량`, `GPU 종류·수·분할`, `독점(기본), vGPU 분할(HAMi 필요), MIG 분할. 특정 카드에 고정 가능. 관리 그룹 단위 {ok}`]
+          ] },
+        items: [
+          `[[도커 이미지 관리|admin-management/settings/resource/docker]] · [[인스턴스 타입 관리|admin-management/settings/resource/instance]] · [[GPU 할당량|admin-management/settings/quota-gpu]]`
+        ],
+        pm: `서빙 엔진은 이미지에 묶여 있어서 엔진을 바꾸거나 올리는 일은 이미지 파일을 새로 들여오는 일입니다. 운영 인수인계 문서에 "삭제하면 안 되는 이미지·인스턴스 타입 목록"을 넣습니다.` }
+    ]
+  },
+  8: {
+    basis: `공식 문서 2026-12-14 확인. 실행 확장(HA)과 모델 서빙은 기준 버전 v1.9.8, GPU 할당량과 HAMi는 v1.9.7입니다.`,
+    blocks: [
+      { h: `유량 값이 문서 판에 따라 다릅니다`,
+        table: { head: [`값`, `위 ③의 기록(v1.9.6 문서)`, `v1.9.8 문서`],
+          rows: [
+            [`최대 동시 실행 수`, `1~200, 기본 10`, `1~3,000, 기본 200`],
+            [`최대 큐 크기`, `기록 없음`, `1~5,000, 기본 1,000 (PD 분리는 1~10,000)`]
+          ] },
+        items: [
+          `형상 관리 시스템의 v1.9.8 릴리스 노트도 APIM 기본값을 큐 1,000·동시 실행 200, 상한을 5,000·3,000으로 적습니다. {cm}`,
+          `이미 만들어 둔 리비전의 값이 업그레이드할 때 자동으로 바뀌는지 {need}`
+        ],
+        pm: `같은 모델과 같은 GPU라도 버전에 따라 게이트웨이의 기본 동시 처리 한도가 20배 다릅니다. 부하시험 결과를 버전이 다른 환경끼리 그대로 비교하지 않고, 보고서에 두 값을 반드시 적습니다.` },
+      { h: `실행 확장(HA) 자동 모드의 값 (v1.9.8)`,
+        table: { head: [`항목`, `기본`, `비고`],
+          rows: [
+            [`전제`, `KEDA`, `자동 모드에 필요. 큐 신호는 Prometheus도 필요, CPU 신호는 불필요`],
+            [`최소 / 최대`, `1 / 4`, `최대는 사이트 상한과 남은 GPU 할당량이 한도`],
+            [`증설 기준`, `큐 5 / CPU 70%`, ``],
+            [`증설 폭`, `1개씩, 60초마다`, `1개에서 4개까지 약 3분`],
+            [`축소 폭`, `100%, 15초마다`, ``],
+            [`증설 지속 시간 / 축소 대기 시간`, `120초 / 600초`, `각각 0~3600`],
+            [`감시 주기`, `15초`, ``]
+          ] },
+        items: [
+          `LLM 계열 엔진은 요청을 묶어 처리해 큐가 잘 쌓이지 않고, 최대 동시 실행 수를 올리는 것이 해법이 아니라고 문서가 적습니다. Triton은 큐와 CPU 신호를 모두 쓰고 커스텀 엔진은 CPU만 씁니다. {ok} [[모델 서빙 실행 확장(HA)|basic-tutorials/guides/llm/model-serving-ha]]`,
+          `PD 분리 서빙은 역할별(라우터, Prefill, Decode)로 확장을 설정합니다. {ok}`,
+          `새 인스턴스가 요청을 받기까지의 지연을 v1.9.8 문서는 "수 분"이라고만 적습니다. 위 ③의 6~8분은 v1.9.6 문서의 표현입니다. {ok}`,
+          `계산: 증설 지속 시간을 "기준을 넘은 상태가 이어져야 하는 시간"으로 읽으면, 120초 뒤 증설이 시작되고 60초마다 1개씩 늘며 인스턴스마다 모델을 올리는 데 수 분이 듭니다. 급증이 시작되고 처리량이 실제로 늘기까지 최소 수 분입니다. 항목의 정확한 뜻은 화면 도움말로 확인합니다. {est}`,
+          `큐가 가득 찼을 때 호출자가 받는 응답 {need}`
+        ],
+        pm: `제안서에 "자동 확장"을 쓰려면 KEDA와 Prometheus가 설치 구성에 들어 있는지 먼저 확인합니다. 인스턴스 하나가 늘 때마다 GPU를 더 점유하므로 최대 개수는 GPU 견적과 같은 말입니다.` },
+      { h: `GPU 나누어 쓰기의 격리 수준 (v1.9.7)`,
+        items: [
+          `vGPU는 리비전 화면에서 코어%(0은 보장 없음, 그 밖에는 1~100)와 메모리%(1~100)를 넣습니다. {ok} [[HAMi vGPU 모드|admin-management/settings/resource/hami-vgpu]]`,
+          `메모리는 강제 상한이라 넘으면 프로세스가 죽을 수 있습니다. 코어는 소프트웨어로 속도를 제한하는 방식입니다. {ok}`,
+          `환경 설정의 HAMi 설정을 저장하면 device plugin 또는 scheduler가 다시 시작됩니다. HAMi가 없으면 vGPU와 MIG 선택지가 숨고 독점으로 고정됩니다. {ok}`,
+          `MIG 노드에서는 코어%와 메모리%를 입력하지 않습니다. {ok} 하드웨어가 정해진 크기로 나누는 방식이기 때문입니다. {gen}`,
+          `실행 확장(HA)과 vGPU를 함께 쓸 때의 동작, 할당량을 넘겨 배포할 때의 동작 {need}`
+        ],
+        pm: `GPU 1장에 임베딩, 리랭킹, 전처리기를 같이 올리는 구성은 비용을 줄이지만 메모리 상한을 넘은 작업이 죽는 위험이 있습니다. 검수 조건에 메모리% 합계와 피크 때 실사용량 실측을 넣습니다.` },
+      { h: `배포 상태와 트래픽 분배`,
+        items: [
+          `리비전의 「트래픽 분배」는 0~100 정수이고 기본은 0입니다. 0보다 큰 리비전만 요청을 받고, 모두 0이면 서빙 주소가 열리지 않습니다. {ok} [[모델 서빙|basic-tutorials/guides/llm/model-serving]]`,
+          `비정상 리비전은 분배에서 자동으로 빠지고 설정값은 남습니다. 「서빙 복구 검증」으로 되돌립니다. {ok} [[모델 서빙 스케일 아웃|basic-tutorials/guides/llm/serving-scaleout]]`,
+          `LoRA 어댑터 리비전은 기반 리비전이 vLLM 이미지 기반이고 배포된 상태여야 합니다. 어댑터 리비전은 실행 확장(HA)을 쓸 수 없습니다. {ok}`
+        ],
+        pm: `"배포는 됐는데 호출이 안 된다"의 첫 확인 항목은 트래픽 분배 값이 0인지입니다. LoRA 어댑터 구성은 어댑터 쪽을 늘릴 수 없어 부하가 큰 업무에는 맞지 않을 수 있습니다.` },
+      { h: `부하시험 증빙으로 쓰는 화면`,
+        table: { head: [`화면`, `읽는 값`, `알려 주는 것`],
+          rows: [
+            [`워크플로우 APIM 탭`, `할당 큐 대기 중, 평균 큐 점유율, 평균 응답 시간, 큐 거부 수와 거부율`, `요청이 버려졌는가`],
+            [`GPU 대시보드 사용 추이`, `활용률, 메모리, 온도, 전력(1시간 ~ 30일)`, `자원이 한계였는가`],
+            [`이용 로그 CSV`, `건별 소요 시간, 결과`, `어느 요청이 느렸는가`]
+          ] },
+        pm: `세 화면을 함께 내면 "느렸다"가 대기 때문인지 자원 때문인지 특정 요청 때문인지 구분됩니다. 판정 기준 수치는 고객과 합의합니다.` }
+    ]
+  }
+};
+
 /* ---------- 데이터 기반 회차 (GenOS 2~10, GenD 1~6) ---------- */
 function lessonHTML(L){
   const n = L.n, sk = SKEL[n] || {docs: L.docs || [], unknown: L.unknown || []}, T = trackOf(n), lbl = LBL(n);
@@ -3489,11 +3799,15 @@ function lessonHTML(L){
       <p class="small muted">가능한 원인은 후보입니다. 확인 결과로 좁히기 전에는 어느 것도 실제 원인으로 확정하지 않습니다.</p></div>`;
   const live = L.live ? `<div class="live"><h4><span class="stamp s-live">실환경</span>실제 환경에서 확인 · genos.genon.ai v1.9.6 · 2026-11-03</h4>${bul(L.live)}</div>` : "";
   const note = L.note ? `<p class="callout"><b>문서 기준</b> ${fmt(L.note)}</p>` : "";
+  const D = DEEP[n];
+  const dblock = b => `<div class="ablock"><h4>${fmt(b.h)}</h4>${b.intro ? `<p class="small muted prose">${fmt(b.intro)}</p>` : ""}${b.table ? tableHTML(b.table) : ""}${b.items ? bul(b.items) : ""}${b.pm ? `<p class="callout"><b>PM에게 뜻하는 것</b> ${fmt(b.pm)}</p>` : ""}</div>`;
+  const deep = D ? `<div class="step"><div class="num">＋</div><div class="body"><h3>기술 심화</h3><p class="muted small prose">개발팀과 같은 말로 논의할 때 필요한 세부입니다. ${fmt(D.basis)}</p><details class="deep" open><summary>주제 ${D.blocks.length}개 · 눌러서 접기/펼치기</summary><div class="deep-body">${D.blocks.map(dblock).join("")}</div></details></div></div>` : "";
   return `<section id="view-${n}" data-view="${n}" hidden>
     <div class="lesson-head"><div class="k"><span class="track-tag" data-track-tag="${T.id}">${T.name}</span>${lbl} · 30분</div><h2>${fmt(L.title)}</h2><p class="meta">근거: ${fmt(L.basis)}</p></div>
     <div class="step"><div class="num">①</div><div class="body"><h3>오늘의 목표</h3><p class="muted small">수업을 마치고 스스로 설명할 수 있으면 체크하세요.</p>${checks(L.goals, "g")}</div></div>
     <div class="step"><div class="num">②</div><div class="body"><h3>쉬운 설명</h3><div class="prose">${L.explain.map(p => `<p>${fmt(p)}</p>`).join("")}</div>${figsAt("explain")}</div></div>
     <div class="step"><div class="num">③</div><div class="body"><h3>자사 플랫폼 적용</h3>${note}${L.apply.map(block).join("")}${live}</div></div>
+    ${deep}
     <div class="step"><div class="num">④</div><div class="body"><h3>직접 확인 (10분): ${fmt(L.task.title)}</h3>${checks(L.task.steps, "t")}
       <p class="small muted">찾은 값을 적어 두세요. 여기 적은 내용은 저장되고, 채팅에서 요청하면 Claude가 읽습니다.</p>
       <div class="ev">${L.task.evidence.map(([id, lab]) => `<label class="field"><span>${fmt(lab)}</span><input type="text" id="ev-${n}-${id}" data-bind="evidence.${id}" autocomplete="off"></label>`).join("")}</div>
